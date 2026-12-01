@@ -1,13 +1,13 @@
 {
  "schema": "outlook_public/1",
- "as_of": "2026-11-30T22:08:25Z",
+ "as_of": "2026-12-01T22:08:39Z",
  "months": [
-  "2026-11",
   "2026-12",
   "2027-01",
   "2027-02",
   "2027-03",
-  "2027-04"
+  "2027-04",
+  "2027-05"
  ],
  "change_days": 7.0,
  "history_since": null,
@@ -60,9 +60,9 @@
      "question": "Another Fed rate hike in 2026?",
      "outcome": null,
      "span": "in 2026",
-     "prob": 97,
-     "prob_text": "97%",
-     "chg_7d": null,
+     "prob": 98,
+     "prob_text": "98%",
+     "chg_7d": 3,
      "thin": false,
      "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026"
     }
@@ -82,7 +82,7 @@
      "span": "in 2026",
      "prob": 99,
      "prob_text": "99%",
-     "chg_7d": null,
+     "chg_7d": 1,
      "thin": false,
      "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026"
     }
@@ -91,40 +91,40 @@
   {
    "category": "fed",
    "topic": "Fed cuts/hikes count & rate level",
-   "row": "Number of rate cuts",
+   "row": "Fed funds rate",
    "venue": "kalshi",
-   "url": "https://kalshi.com/markets/kxratecutcount",
+   "url": "https://kalshi.com/markets/kxfed",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Number of rate cuts in 2026? (In 2026): Exactly 0 cuts",
-     "outcome": "Exactly 0 cuts",
-     "span": "in 2026",
-     "prob": 99,
-     "prob_text": "99%",
-     "chg_7d": null,
+     "question": "Fed funds rate after Dec 2026 meeting? (On Dec 9, 2026): Above 4.25%",
+     "outcome": "Above 4.25%",
+     "span": "on Dec 9",
+     "prob": 5,
+     "prob_text": "5%",
+     "chg_7d": 1,
      "thin": false,
-     "url": "https://kalshi.com/markets/kxratecutcount"
+     "url": "https://kalshi.com/markets/kxfed"
     }
    ]
   },
   {
    "category": "fed",
    "topic": "Fed chair / governors",
-   "row": "NVIDIA VP Kimberly Powell announced resignation or removal",
+   "row": "Jerome Powell out of Fed Board",
    "venue": "polymarket",
-   "url": "https://polymarket.com/event/nvidia-vp-kimberly-powell-announced-resignation-or-removal-byptptpt",
+   "url": "https://polymarket.com/event/jerome-powell-out-from-fed-board-by",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+     "question": "Jerome Powell out from Fed Board by December 31?",
      "outcome": null,
      "span": null,
-     "prob": 12,
-     "prob_text": "12%",
-     "chg_7d": null,
+     "prob": 3,
+     "prob_text": "3%",
+     "chg_7d": -6,
      "thin": false,
-     "url": "https://polymarket.com/event/nvidia-vp-kimberly-powell-announced-resignation-or-removal-byptptpt"
+     "url": "https://polymarket.com/event/jerome-powell-out-from-fed-board-by"
     }
    ]
   },
@@ -140,9 +140,9 @@
      "question": "Will Trump publicly criticize Kevin Warsh? (2027): Before Jan 1, 2027",
      "outcome": null,
      "span": null,
-     "prob": 21,
-     "prob_text": "21%",
-     "chg_7d": null,
+     "prob": 19,
+     "prob_text": "19%",
+     "chg_7d": 0,
      "thin": false,
      "url": "https://kalshi.com/markets/kxdjtattackwarsh"
     }
@@ -160,9 +160,9 @@
      "question": "Will the Fed Hike–Pause–Hike in the next three decisions (Sep–Oct–Dec)?",
      "outcome": "Hike–Pause–Hike",
      "span": "Sep–Oct–Dec",
-     "prob": 98,
-     "prob_text": "98%",
-     "chg_7d": null,
+     "prob": 99,
+     "prob_text": "99%",
+     "chg_7d": 3,
      "thin": false,
      "url": "https://polymarket.com/event/fed-decisions-sepdec"
     },
@@ -171,9 +171,9 @@
      "question": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?",
      "outcome": "Pause-Hike-Hike",
      "span": "Oct–Dec–Jan",
-     "prob": 52,
-     "prob_text": "52%",
-     "chg_7d": null,
+     "prob": 53,
+     "prob_text": "53%",
+     "chg_7d": 0,
      "thin": false,
      "url": "https://polymarket.com/event/fed-decisions-oct-jan"
     }
@@ -191,9 +191,9 @@
      "question": "CPI YoY in November (In Nov 2026): Above 3.6%",
      "outcome": "Above 3.6%",
      "span": "Nov Inflation",
-     "prob": 66,
-     "prob_text": "66%",
-     "chg_7d": null,
+     "prob": 69,
+     "prob_text": "69%",
+     "chg_7d": 3,
      "thin": false,
      "url": "https://kalshi.com/markets/kxcpiyoy"
     },
@@ -202,9 +202,9 @@
      "question": "CPI YoY in December (In Dec 2026): Above 3.4%",
      "outcome": "Above 3.4%",
      "span": "Dec Inflation",
-     "prob": 49,
-     "prob_text": "49%",
-     "chg_7d": null,
+     "prob": 52,
+     "prob_text": "52%",
+     "chg_7d": 7,
      "thin": false,
      "url": "https://kalshi.com/markets/kxcpiyoy"
     }
@@ -213,20 +213,31 @@
   {
    "category": "macro_data",
    "topic": "US payrolls / unemployment",
-   "row": "Unemployment",
+   "row": "Jobs numbers",
    "venue": "kalshi",
-   "url": "https://kalshi.com/markets/kxu3",
+   "url": "https://kalshi.com/markets/kxpayrolls",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Unemployment in November (In Nov 2026): Above 4.1%",
-     "outcome": "Above 4.1%",
-     "span": "Nov Unemployment",
-     "prob": 40,
-     "prob_text": "40%",
+     "question": "Jobs numbers in Nov 2026? (In Nov 2026): Above 100,000",
+     "outcome": "Above 100,000",
+     "span": "Nov Jobs numbers",
+     "prob": 54,
+     "prob_text": "54%",
+     "chg_7d": 11,
+     "thin": false,
+     "url": "https://kalshi.com/markets/kxpayrolls"
+    },
+    {
+     "month": "2027-01",
+     "question": "Jobs numbers in Dec 2026? (In Dec 2026): Above 100,000",
+     "outcome": "Above 100,000",
+     "span": "Dec Jobs numbers",
+     "prob": 50,
+     "prob_text": "50%",
      "chg_7d": null,
      "thin": false,
-     "url": "https://kalshi.com/markets/kxu3"
+     "url": "https://kalshi.com/markets/kxpayrolls"
     }
    ]
   },
@@ -239,13 +250,13 @@
    "cells": [
     {
      "month": "2027-01",
-     "question": "Will US GDP growth in Q4 2026 be between 2.5% and 3.0%?",
-     "outcome": "2.5% to 3.0%",
+     "question": "Will US GDP growth in Q4 2026 be between 3.5% and 4.0%?",
+     "outcome": "3.5% to 4.0%",
      "span": "Q4 2026",
-     "prob": 20,
-     "prob_text": "20%",
+     "prob": 22,
+     "prob_text": "22%",
      "chg_7d": null,
-     "thin": true,
+     "thin": false,
      "url": "https://polymarket.com/event/us-gdp-growth-in-q4-2026"
     }
    ]
@@ -253,20 +264,20 @@
   {
    "category": "macro_data",
    "topic": "US recession",
-   "row": "Recession",
-   "venue": "kalshi",
-   "url": "https://kalshi.com/markets/kxrecssnber",
+   "row": "US recession",
+   "venue": "polymarket",
+   "url": "https://polymarket.com/event/us-recession-by-end-of-2026",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Recession this year? (In 2026): Starts",
-     "outcome": "Starts",
-     "span": "in 2026",
-     "prob": 3,
-     "prob_text": "3%",
-     "chg_7d": null,
+     "question": "US recession by end of 2026?",
+     "outcome": null,
+     "span": null,
+     "prob": 2,
+     "prob_text": "2%",
+     "chg_7d": -1,
      "thin": false,
-     "url": "https://kalshi.com/markets/kxrecssnber"
+     "url": "https://polymarket.com/event/us-recession-by-end-of-2026"
     }
    ]
   },
@@ -279,12 +290,12 @@
    "cells": [
     {
      "month": "2026-12",
-     "question": "Will the 5-year Treasury yield hit 5.05% before 2027?",
-     "outcome": "≥ 5.05%",
+     "question": "Will the 5-year Treasury yield hit 5.10% before 2027?",
+     "outcome": "≥ 5.10%",
      "span": null,
-     "prob": 23,
-     "prob_text": "23%",
-     "chg_7d": null,
+     "prob": 17,
+     "prob_text": "17%",
+     "chg_7d": 1,
      "thin": false,
      "url": "https://polymarket.com/event/how-high-will-5-year-treasury-yield-go-before-2027"
     }
@@ -293,42 +304,42 @@
   {
    "category": "macro_data",
    "topic": "Non-US macro prints & central banks",
-   "row": "Bank of England decision",
+   "row": "Bank of Brazil decision",
    "venue": "polymarket",
-   "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
+   "url": "https://polymarket.com/event/bank-of-brazil-decision-in-december-20260918",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-     "outcome": "25 bps increase",
+     "question": "Will the Bank of Brazil make no change to the target for the Selic rate at the December meeting?",
+     "outcome": "No Change",
      "span": null,
-     "prob": 80,
-     "prob_text": "80%",
-     "chg_7d": null,
+     "prob": 95,
+     "prob_text": "95%",
+     "chg_7d": 6,
      "thin": false,
-     "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026"
+     "url": "https://polymarket.com/event/bank-of-brazil-decision-in-december-20260918"
     },
     {
-     "month": "2027-02",
-     "question": "Will the Bank of England increase the Bank Rate by 25 bps at the February meeting?",
-     "outcome": "25 bps increase",
+     "month": "2027-01",
+     "question": "Will the Bank of Brazil make no change to the target for the Selic rate at the January meeting?",
+     "outcome": "No Change",
      "span": null,
-     "prob": 59,
-     "prob_text": "59%",
-     "chg_7d": null,
+     "prob": 74,
+     "prob_text": "74%",
+     "chg_7d": 10,
      "thin": false,
-     "url": "https://polymarket.com/event/bank-of-england-decision-in-february-2027"
+     "url": "https://polymarket.com/event/bank-of-brazil-decision-in-january-2027"
     },
     {
      "month": "2027-03",
-     "question": "Will the Bank of England increase the Bank Rate by 25 bps at the March meeting?",
-     "outcome": "25 bps increase",
+     "question": "Will the Bank of Brazil make no change to the target for the Selic rate at the March meeting?",
+     "outcome": "No Change",
      "span": null,
-     "prob": 55,
-     "prob_text": "55%",
-     "chg_7d": null,
+     "prob": 59,
+     "prob_text": "59%",
+     "chg_7d": 9,
      "thin": false,
-     "url": "https://polymarket.com/event/bank-of-england-decision-in-march-2027"
+     "url": "https://polymarket.com/event/bank-of-brazil-decision-in-march-2027"
     }
    ]
   },
@@ -346,7 +357,7 @@
      "span": null,
      "prob": 45,
      "prob_text": "45%",
-     "chg_7d": null,
+     "chg_7d": 0,
      "thin": false,
      "url": "https://polymarket.com/event/next-french-presidential-election"
     }
@@ -364,9 +375,9 @@
      "question": "Which leaders will leave office in 2026? (Before Jan 1, 2027): Benjamin Netanyahu",
      "outcome": "Benjamin Netanyahu",
      "span": "in 2026",
-     "prob": 83,
-     "prob_text": "83%",
-     "chg_7d": null,
+     "prob": 88,
+     "prob_text": "88%",
+     "chg_7d": 51,
      "thin": false,
      "url": "https://kalshi.com/markets/kxleadersout"
     }
@@ -375,60 +386,148 @@
   {
    "category": "geopolitics",
    "topic": "Middle East (Iran / Israel / Hormuz)",
-   "row": "Israel x Iran ceasefire continues",
+   "row": "US announces end of Iranian blockade",
    "venue": "polymarket",
-   "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+   "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Israel x Iran ceasefire continues through December 31?",
+     "question": "US announces end of Iranian blockade by December 31, 2026?",
      "outcome": null,
      "span": null,
-     "prob": 74,
-     "prob_text": "74%",
-     "chg_7d": null,
+     "prob": 7,
+     "prob_text": "7%",
+     "chg_7d": -9,
      "thin": false,
-     "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963"
+     "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080"
+    },
+    {
+     "month": "2027-01",
+     "question": "US announces end of Iranian blockade by January 31, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 18,
+     "prob_text": "18%",
+     "chg_7d": -6,
+     "thin": false,
+     "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080"
+    },
+    {
+     "month": "2027-02",
+     "question": "US announces end of Iranian blockade by February 28, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 29,
+     "prob_text": "29%",
+     "chg_7d": -4,
+     "thin": false,
+     "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080"
+    },
+    {
+     "month": "2027-03",
+     "question": "US announces end of Iranian blockade by March 31, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 40,
+     "prob_text": "40%",
+     "chg_7d": -9,
+     "thin": false,
+     "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080"
     }
    ]
   },
   {
    "category": "geopolitics",
    "topic": "Russia / Ukraine / NATO",
-   "row": "Will Ukraine recapture Crimean territory",
+   "row": "Russia x Ukraine ceasefire agreement",
    "venue": "polymarket",
-   "url": "https://polymarket.com/event/will-ukraine-recapture-crimean-territory-by-june-30-2026",
+   "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Will Ukraine recapture Crimean territory by December 31, 2026?",
+     "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
      "outcome": null,
      "span": null,
-     "prob": 1,
-     "prob_text": "1%",
-     "chg_7d": null,
+     "prob": 7,
+     "prob_text": "7%",
+     "chg_7d": -3,
      "thin": false,
-     "url": "https://polymarket.com/event/will-ukraine-recapture-crimean-territory-by-june-30-2026"
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
+    },
+    {
+     "month": "2027-01",
+     "question": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 16,
+     "prob_text": "16%",
+     "chg_7d": -2,
+     "thin": false,
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
+    },
+    {
+     "month": "2027-02",
+     "question": "Russia x Ukraine ceasefire agreement by February 28, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 19,
+     "prob_text": "19%",
+     "chg_7d": -1,
+     "thin": false,
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
+    },
+    {
+     "month": "2027-03",
+     "question": "Russia x Ukraine ceasefire agreement by March 31, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 24,
+     "prob_text": "24%",
+     "chg_7d": -2,
+     "thin": false,
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
+    },
+    {
+     "month": "2027-04",
+     "question": "Russia x Ukraine ceasefire agreement by April 30, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 32,
+     "prob_text": "32%",
+     "chg_7d": 1,
+     "thin": false,
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
+    },
+    {
+     "month": "2027-05",
+     "question": "Russia x Ukraine ceasefire agreement by May 31, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 54,
+     "prob_text": "54%",
+     "chg_7d": -1,
+     "thin": false,
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
     }
    ]
   },
   {
    "category": "geopolitics",
    "topic": "China / Taiwan / Korea",
-   "row": "Xi Jinping out",
+   "row": "Kim Jong Un visits China",
    "venue": "polymarket",
-   "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
+   "url": "https://polymarket.com/event/kim-jong-un-visits-china-by",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Xi Jinping out before 2027?",
+     "question": "Kim Jong Un visits China by December 31, 2026?",
      "outcome": null,
      "span": null,
-     "prob": 1,
-     "prob_text": "1%",
+     "prob": 4,
+     "prob_text": "4%",
      "chg_7d": null,
      "thin": false,
-     "url": "https://polymarket.com/event/xi-jinping-out-before-2027"
+     "url": "https://polymarket.com/event/kim-jong-un-visits-china-by"
     }
    ]
   },
@@ -446,29 +545,9 @@
      "span": null,
      "prob": 93,
      "prob_text": "93%",
-     "chg_7d": null,
+     "chg_7d": 1,
      "thin": false,
      "url": "https://kalshi.com/markets/kxvenezuelaleader"
-    }
-   ]
-  },
-  {
-   "category": "us_politics",
-   "topic": "US midterms: House / Senate control",
-   "row": "Balance of Power: Election",
-   "venue": "polymarket",
-   "url": "https://polymarket.com/event/balance-of-power-2028-election",
-   "cells": [
-    {
-     "month": "2026-11",
-     "question": "Will the Democrats win the Presidency, Senate, and House in 2028?",
-     "outcome": "Democratic Trifecta",
-     "span": null,
-     "prob": 63,
-     "prob_text": "63%",
-     "chg_7d": null,
-     "thin": false,
-     "url": "https://polymarket.com/event/balance-of-power-2028-election"
     }
    ]
   },
@@ -484,11 +563,62 @@
      "question": "Trump out as President before 2027?",
      "outcome": null,
      "span": null,
-     "prob": 1,
-     "prob_text": "1%",
-     "chg_7d": null,
+     "prob": 2,
+     "prob_text": "2%",
+     "chg_7d": -1,
      "thin": false,
      "url": "https://polymarket.com/event/trump-out-as-president-before-2027"
+    }
+   ]
+  },
+  {
+   "category": "us_politics",
+   "topic": "Shutdown / legislation / cabinet",
+   "row": "Marco Rubio out as Secretary of State",
+   "venue": "polymarket",
+   "url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-byptptpt",
+   "cells": [
+    {
+     "month": "2026-12",
+     "question": "Marco Rubio out as Secretary of State by December 31, 2026?",
+     "outcome": null,
+     "span": null,
+     "prob": 6,
+     "prob_text": "6%",
+     "chg_7d": -5,
+     "thin": false,
+     "url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-byptptpt"
+    },
+    {
+     "month": "2027-03",
+     "question": "Marco Rubio out as Secretary of State by March 31, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 20,
+     "prob_text": "20%",
+     "chg_7d": -6,
+     "thin": false,
+     "url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-byptptpt"
+    }
+   ]
+  },
+  {
+   "category": "us_politics",
+   "topic": "Shutdown / legislation / cabinet",
+   "row": "Clarity Act signed into law",
+   "venue": "polymarket",
+   "url": "https://polymarket.com/event/clarity-act-signed-into-law-in-2026",
+   "cells": [
+    {
+     "month": "2026-12",
+     "question": "Clarity Act (H.R.3633) signed into law in 2026?",
+     "outcome": null,
+     "span": "in 2026",
+     "prob": 1,
+     "prob_text": "1%",
+     "chg_7d": 0,
+     "thin": false,
+     "url": "https://polymarket.com/event/clarity-act-signed-into-law-in-2026"
     }
    ]
   },
@@ -504,9 +634,9 @@
      "question": "Government shutdown on Dec 12, 2026? (Dec 12, 2026)",
      "outcome": null,
      "span": "on Dec 12",
-     "prob": 27,
-     "prob_text": "27%",
-     "chg_7d": null,
+     "prob": 23,
+     "prob_text": "23%",
+     "chg_7d": -7,
      "thin": false,
      "url": "https://kalshi.com/markets/kxgovtshutdown"
     }
@@ -515,60 +645,40 @@
   {
    "category": "us_politics",
    "topic": "Other us_politics",
-   "row": "Van Hollen first-ballot votes for Senate Democratic leader",
-   "venue": "kalshi",
-   "url": "https://kalshi.com/markets/kxvanhollenvotes",
-   "cells": [
-    {
-     "month": "2027-01",
-     "question": "How many votes will Van Hollen get on the first Senate leader ballot? (Senate Democratic leader election): At least 16",
-     "outcome": "At least 16",
-     "span": "to Jan 2",
-     "prob": 61,
-     "prob_text": "61%",
-     "chg_7d": null,
-     "thin": false,
-     "url": "https://kalshi.com/markets/kxvanhollenvotes"
-    }
-   ]
-  },
-  {
-   "category": "us_politics",
-   "topic": "Other us_politics",
-   "row": "Next Senate Majority Leader",
+   "row": "Who will Trump pardon",
    "venue": "polymarket",
-   "url": "https://polymarket.com/event/next-senate-majority-leader-485",
+   "url": "https://polymarket.com/event/who-will-trump-pardon-before-2027",
    "cells": [
     {
-     "month": "2026-11",
-     "question": "Will Chuck Schumer be the next Senate Majority Leader?",
-     "outcome": "Chuck Schumer",
+     "month": "2026-12",
+     "question": "Will Trump pardon Jensen Huang before 2027?",
+     "outcome": "Jensen Huang",
      "span": null,
-     "prob": 97,
-     "prob_text": "97%",
+     "prob": 4,
+     "prob_text": "4%",
      "chg_7d": null,
      "thin": false,
-     "url": "https://polymarket.com/event/next-senate-majority-leader-485"
+     "url": "https://polymarket.com/event/who-will-trump-pardon-before-2027"
     }
    ]
   },
   {
    "category": "us_politics",
    "topic": "Other us_politics",
-   "row": "120th Congress: Who will be elected Senate Majority Leader?",
+   "row": "Who will leave the Trump administration",
    "venue": "kalshi",
-   "url": "https://kalshi.com/markets/kxsenmaj",
+   "url": "https://kalshi.com/markets/kxtrumpadminleave",
    "cells": [
     {
-     "month": "2027-01",
-     "question": "120th Congress: Who will be Senate Majority Leader? (In 2027): Chuck Schumer",
-     "outcome": "Chuck Schumer",
-     "span": null,
-     "prob": 97,
-     "prob_text": "97%",
+     "month": "2026-12",
+     "question": "Who will leave their role in the Trump administration in 2026? (before 2027): Kyle Diamantas",
+     "outcome": "Kyle Diamantas",
+     "span": "in 2026",
+     "prob": 99,
+     "prob_text": ">99%",
      "chg_7d": null,
      "thin": false,
-     "url": "https://kalshi.com/markets/kxsenmaj"
+     "url": "https://kalshi.com/markets/kxtrumpadminleave"
     }
    ]
   },
@@ -586,7 +696,7 @@
      "span": null,
      "prob": 2,
      "prob_text": "2%",
-     "chg_7d": null,
+     "chg_7d": -1,
      "thin": false,
      "url": "https://polymarket.com/event/crude-oil-all-time-high-by"
     },
@@ -597,29 +707,9 @@
      "span": null,
      "prob": 13,
      "prob_text": "13%",
-     "chg_7d": null,
+     "chg_7d": -1,
      "thin": false,
      "url": "https://polymarket.com/event/crude-oil-all-time-high-by"
-    }
-   ]
-  },
-  {
-   "category": "commodities",
-   "topic": "Oil (WTI / Brent) price ladders",
-   "row": "Texas crude oil production",
-   "venue": "kalshi",
-   "url": "https://kalshi.com/markets/kxtxoil",
-   "cells": [
-    {
-     "month": "2026-12",
-     "question": "Texas crude oil production in 2026 (2026): Above 5.6 million barrels/day",
-     "outcome": "Above 5.6 million barrels/day",
-     "span": "in 2026",
-     "prob": 99,
-     "prob_text": "99%",
-     "chg_7d": null,
-     "thin": false,
-     "url": "https://kalshi.com/markets/kxtxoil"
     }
    ]
   },
@@ -637,7 +727,7 @@
      "span": null,
      "prob": 5,
      "prob_text": "5%",
-     "chg_7d": null,
+     "chg_7d": -2,
      "thin": false,
      "url": "https://kalshi.com/markets/kxwtimax"
     }
@@ -657,7 +747,7 @@
      "span": null,
      "prob": 1,
      "prob_text": "1%",
-     "chg_7d": null,
+     "chg_7d": -1,
      "thin": false,
      "url": "https://polymarket.com/event/what-will-gold-gc-hit-by-end-of-december"
     }
@@ -672,14 +762,34 @@
    "cells": [
     {
      "month": "2026-12",
-     "question": "US gas prices this week (On Dec 7, 2026): Above 3.44",
-     "outcome": "Above 3.44",
+     "question": "US gas prices this week (On Dec 7, 2026): Above 3.50",
+     "outcome": "Above 3.50",
      "span": "on Dec 7",
-     "prob": 54,
-     "prob_text": "54%",
+     "prob": 47,
+     "prob_text": "47%",
      "chg_7d": null,
      "thin": false,
      "url": "https://kalshi.com/markets/kxaaagasw"
+    }
+   ]
+  },
+  {
+   "category": "commodities",
+   "topic": "Other commodities",
+   "row": "US gas price",
+   "venue": "kalshi",
+   "url": "https://kalshi.com/markets/kxaaagasm",
+   "cells": [
+    {
+     "month": "2026-12",
+     "question": "Gas prices in the US in Dec 2026? (On Dec 31, 2026): Above 2.90",
+     "outcome": "Above 2.90",
+     "span": null,
+     "prob": 99,
+     "prob_text": "99%",
+     "chg_7d": null,
+     "thin": false,
+     "url": "https://kalshi.com/markets/kxaaagasm"
     }
    ]
   },
@@ -697,7 +807,7 @@
      "span": "in 2026",
      "prob": 5,
      "prob_text": "5%",
-     "chg_7d": null,
+     "chg_7d": 1,
      "thin": false,
      "url": "https://kalshi.com/markets/kxaaagasmax"
     }
@@ -715,31 +825,11 @@
      "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
      "outcome": "↓ 55,000",
      "span": "in 2026",
-     "prob": 63,
-     "prob_text": "63%",
-     "chg_7d": null,
+     "prob": 51,
+     "prob_text": "51%",
+     "chg_7d": -9,
      "thin": false,
      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
-    }
-   ]
-  },
-  {
-   "category": "crypto",
-   "topic": "Bitcoin price ladders",
-   "row": "Will BTC fall below 50k before hitting 100k?",
-   "venue": "kalshi",
-   "url": "https://kalshi.com/markets/kxbtc50vs100",
-   "cells": [
-    {
-     "month": "2026-12",
-     "question": "Will BTC hit $50,000 before $100,000? (Before Dec 31, 2026 at 11:59 PM ET): 50,000 first",
-     "outcome": "50,000 first",
-     "span": null,
-     "prob": 33,
-     "prob_text": "33%",
-     "chg_7d": null,
-     "thin": false,
-     "url": "https://kalshi.com/markets/kxbtc50vs100"
     }
    ]
   },
@@ -755,11 +845,31 @@
      "question": "How low will Bitcoin get in 2026? (In 2026): Below $55,000.00",
      "outcome": "Below $55,000.00",
      "span": "in 2026",
-     "prob": 64,
-     "prob_text": "64%",
-     "chg_7d": null,
+     "prob": 51,
+     "prob_text": "51%",
+     "chg_7d": -13,
      "thin": false,
      "url": "https://kalshi.com/markets/kxbtcminy"
+    }
+   ]
+  },
+  {
+   "category": "crypto",
+   "topic": "Bitcoin price ladders",
+   "row": "Will BTC fall below 50k before hitting 100k?",
+   "venue": "kalshi",
+   "url": "https://kalshi.com/markets/kxbtc50vs100",
+   "cells": [
+    {
+     "month": "2026-12",
+     "question": "Will BTC hit $50,000 before $100,000? (Before Dec 31, 2026 at 11:59 PM ET): 50,000 first",
+     "outcome": "50,000 first",
+     "span": null,
+     "prob": 27,
+     "prob_text": "27%",
+     "chg_7d": -1,
+     "thin": false,
+     "url": "https://kalshi.com/markets/kxbtc50vs100"
     }
    ]
   },
@@ -775,9 +885,9 @@
      "question": "Will Ethereum dip to $1,500 by December 31, 2026?",
      "outcome": "↓ 1,500",
      "span": "in 2026",
-     "prob": 55,
-     "prob_text": "55%",
-     "chg_7d": null,
+     "prob": 44,
+     "prob_text": "44%",
+     "chg_7d": -12,
      "thin": false,
      "url": "https://polymarket.com/event/what-price-will-ethereum-hit-before-2027"
     }
@@ -795,9 +905,9 @@
      "question": "How low will Ethereum get in 2026? (2026): Below $1,500.00",
      "outcome": "Below $1,500.00",
      "span": "in 2026",
-     "prob": 56,
-     "prob_text": "56%",
-     "chg_7d": null,
+     "prob": 42,
+     "prob_text": "42%",
+     "chg_7d": -12,
      "thin": false,
      "url": "https://kalshi.com/markets/kxethminy"
     }
@@ -817,6 +927,17 @@
      "span": null,
      "prob": 2,
      "prob_text": "2%",
+     "chg_7d": null,
+     "thin": false,
+     "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by"
+    },
+    {
+     "month": "2027-03",
+     "question": "Will the RSA-2048 challenge number be factored by March 31, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 6,
+     "prob_text": "6%",
      "chg_7d": null,
      "thin": false,
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by"
