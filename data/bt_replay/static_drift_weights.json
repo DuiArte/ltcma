@@ -3,13 +3,13 @@
  "label": "out-of-sample replay",
  "rules_frozen": "2026-05-30",
  "start": "2026-04-30",
- "asof": "2026-11-30",
+ "asof": "2026-12-01",
  "metrics": {
-  "return_pct": -4.05,
+  "return_pct": -4.14,
   "max_drawdown_pct": -6.5,
-  "trading_days": 147,
+  "trading_days": 148,
   "n_trades": 18,
-  "n_rebalances": 6
+  "n_rebalances": 7
  },
  "seam": {
   "check": "monthly returns of sleeves A and B recomputed on fresh prices, and of the 50/30/20 book built from them plus the frozen sleeve C, vs the frozen files (absolute)",
@@ -176,6 +176,7 @@
   {"date":"2026-11-24","value":95.59},
   {"date":"2026-11-25","value":95.66},
   {"date":"2026-11-27","value":95.96},
-  {"date":"2026-11-30","value":95.95}
+  {"date":"2026-11-30","value":95.94},
+  {"date":"2026-12-01","value":95.86}
  ]
 }

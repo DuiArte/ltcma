@@ -1,7 +1,7 @@
 metric,value
-p_calm_to_calm,0.8962264150943396
-p_calm_to_stress,0.10377358490566038
+p_calm_to_calm,0.897196261682243
+p_calm_to_stress,0.102803738317757
 p_stress_to_calm,0.18867924528301888
 p_stress_to_stress,0.8113207547169812
-p_stress_uncond,0.3375
-n_months,160.0
+p_stress_uncond,0.33540372670807456
+n_months,161.0
