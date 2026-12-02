@@ -861,7 +861,7 @@ fxa_section = build_fxa()
 # This decomposition is BLOTTER-FREE on purpose. The previous model defined
 # realized = (snapshot cost basis) - (blotter net-invested), which fabricated
 # profit whenever the broker's shares disagreed with the blotter — e.g. XLE
-# (105 sh, zero recorded trades) booked its entire cost basis as "realized"
+# (shares with no recorded trade) booked its entire cost basis as "realized"
 # (the XLE anti-pattern, Rule 2). Undocumented adds are buys: they raise cost
 # basis only, never P/L.
 CAPITAL = BASELINE * SCALE                          # 10M real x1.8 = 18M (scaled display)
@@ -1147,7 +1147,7 @@ def _anon_j(t, sh, px):
     Banda MINIMA a proposito (Carlos, 2026-09-23): lo justo para que ningun precio
     publicado coincida con el del extracto, y lo bastante chico para no tocar la lectura
     del trade. La zona muerta existe porque una banda uniforme desde 0 deja sorteos casi
-    nulos -- la primera version imprimio `14 @ 6,930.00 -> 6,929.03`, un 0.014% que a
+    nulos -- la primera version movio un precio apenas en el segundo decimal, un 0.014% que a
     efectos de cruce es el mismo precio.
 
     Los TITULOS NO se tocan (solo llevan SCALE), asi que shares_pub x precio_pub queda a
@@ -1365,8 +1365,8 @@ _DM = "__detalle_movimientos__"           # sentinel source id, not a path
 _DMF = [os.path.join(_HISTD, "DetalleMovimientos_228128_31082026_p%d.csv" % i) for i in range(8)]
 _DMF += [os.path.join(_HISTD, "DetalleMovimientos_228128_21092026.csv")]
 _DMF += [os.path.join(_HISTD, "DetalleMovimientos_228128_23092026.csv")]   # de-risk 23-sep: 5 ventas (QQQ/VGT/VUG/SOXX x2). Alimentar el walk, NO aflojar guards.
-_DMF += [os.path.join(_HISTD, "DetalleMovimientos_228128_07102026.csv")]   # 01-oct: BIL buy, NVDA + XLE sells (XLE row says Cancelada, 2 sh assigned = fill)
-_DMF += [os.path.join(_HISTD, "DetalleMovimientos_228128_20261021.csv")]   # 13-oct VUG buy, 16-oct DCA QQQ/VGT/VUG/SOXX (SOXX 23+10+10 partials)
+_DMF += [os.path.join(_HISTD, "DetalleMovimientos_228128_07102026.csv")]   # 01-oct: BIL buy, NVDA + XLE sells (an XLE row says Cancelada but has shares assigned = fill)
+_DMF += [os.path.join(_HISTD, "DetalleMovimientos_228128_20261021.csv")]   # 13-oct VUG buy, 16-oct DCA QQQ/VGT/VUG/SOXX (SOXX filled in partials)
 _DMF += [os.path.join(_HISTD, "DetalleMovimientos_228128_20261030.csv")]   # 23-oct DCA + XLE trim, 29-oct AAPL/IBM sells + GOOGL buy (one row says Cancelada = fill), 30-oct DCA
 _DMF += [os.path.join(_HISTD, "DetalleMovimientos_228128_20261109.csv")]   # 05-nov DCA (SOXX in post-split units, after its 3:1 split that day)
 _DMF += [os.path.join(_HISTD, "DetalleMovimientos_228128_20261120.csv")]   # 11-nov NVDA buy, LLY + COST sold out; 20-nov DCA QQQ/VGT/VUG/SOXX
@@ -1376,10 +1376,9 @@ _DM_CACHE = None
 
 def _dm_fill_px(r, sh):
     """The price a fill EXECUTED at: Importe bruto / Titulos asignados (= the row's `Costo promedio`).
-    `Precio de la orden` is the ORDER's price -- for a limit order, the limit. 44 of 249 fills differ, and
-    7 of them (from 13-Aug on) reach the markers through this family. Example: VGT on 20-Nov had a 1,915.19
-    limit and filled at 1,904.00. The older Historial exports already carry the executed price (VGT 12-May:
-    1,904.76 against a 1,914 order), so this puts both families on one convention (2026-11-27).
+    `Precio de la orden` is the ORDER's price -- for a limit order, the limit, and limit orders often fill
+    better than it. The older Historial exports already carry the executed price, so this puts both
+    families on one convention (2026-11-27).
     Display only: cost and P&L come from the net amount. Falls back to the order price for a row with no gross."""
     gross = _rnum(r.get("Importe bruto"))
     return round(gross / sh, 6) if sh > 0 and gross > 0 else _rnum(r.get("Precio de la orden"))
@@ -2173,8 +2172,8 @@ def _realized_row(r):
     # number -- they must never diverge, or the sort attribute republishes the real book.
     # 2026-09-23: los precios por accion de esta tabla YA NO son exactos.
     # Esta era la SEGUNDA superficie con precios de trade y el primer parche solo cubrio
-    # los hovers de los markers: el sitio publicaba `12,980.00`, el precio real al que se
-    # vendio QQQ el 23-sep, listo para cruzar contra un extracto. El mismo `j` se aplica a
+    # los hovers de los markers: el sitio publicaba el precio real de una venta de QQQ,
+    # listo para cruzar contra un extracto. El mismo `j` se aplica a
     # avg_sell Y avg_cost (asi el spread entre ambos se mueve <=0.30% y nada mas), solo en
     # el RENDER: `_RROWS` y todos los agregados siguen siendo reales, y el assert de la
     # identidad de arriba corre sobre el sidecar, antes de esto.
@@ -2688,7 +2687,7 @@ except Exception as _xe:
 # --- GUARD: ningun precio por accion REAL llega a una superficie de precios --------
 # Dos superficies publican precio de trade: el hover de los markers y la tabla de
 # Realizados. El primer parche solo cubrio la primera, asi que la segunda publicaba
-# `12,980.00`, el precio real de la venta de QQQ del 23-sep.
+# el precio real de una venta de QQQ.
 # ⚠️ Un barrido de subcadena sobre TODO el HTML no sirve: un numero suelto coincide por
 # mil razones inocentes (ticks de eje, puntos de la curva, la conversion a USD de otra
 # cosa). Ese intento dio 5 falsos positivos. Se comprueban las CELDAS concretas, con el
