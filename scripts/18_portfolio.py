@@ -139,6 +139,16 @@ def cval(mxn, dec=0, signed=False):
     return (f'<span class="cval" data-mxn="{f(mxn, dec)}" '
             f'data-usd="{f(mxn / RATE, dec)}">{f(mxn, dec)}</span>')
 
+
+def cval_usd(mxn, usd, dec=0, signed=False):
+    """A figure whose dollar side is NOT the peso amount at today's rate: a cost at each fill's OWN rate, or a
+    P/L measured in dollars. usd=None prints a dash: the dollar view has no such leg (FX P/L). Introduced
+    2026-12-02, when the Holdings USD columns were all cval() -- peso cost / today's rate -- so Value/Cost in
+    dollars reproduced the PESO return (HD: +20.6% read in USD vs its true +4.75%)."""
+    f = fmts if signed else fmt
+    u = "&mdash;" if usd is None else f(usd, dec)
+    return f'<span class="cval" data-mxn="{f(mxn, dec)}" data-usd="{u}">{f(mxn, dec)}</span>'
+
 # Map portfolio tickers to yfinance symbols — BMV (.MX) listings, MXN-native.
 TICKER_MAP = {
     "BA": "BA.MX", "GLD": "GLD.MX", "GOOGL": "GOOGL.MX",
@@ -834,12 +844,13 @@ def build_fxa():
 move on the original cost) and a small <b>Interaction</b> cross term. The three sum
 exactly to Total = market value &minus; cost &mdash; the same Total (and the same
 FX) as the Holdings table, which folds Interaction into its Stock column. Peso-native
-holdings (GMEXICO&nbsp;B) carry no FX leg. Values follow the currency toggle and are
-scaled; percentages are exact.
+holdings (GMEXICO&nbsp;B) carry no FX leg. This is the PESO investor's split: values follow the
+currency toggle (in dollars, the same peso amounts at today's rate) and are scaled; the percentages are
+exact peso returns. A holding's dollar return, on its cost at each purchase's own rate, is in the Holdings table.
 <span class="muted">&asymp; = purchase FX estimated (no trade ticket).</span></p>
 <div class="tile" style="padding:0 16px 8px;overflow-x:auto;-webkit-overflow-scrolling:touch">
 <table class="ptable" style="min-width:560px"><thead><tr>
-<th>Holding</th><th>Stock P/L</th><th>FX P/L</th><th>Interaction</th><th>Total P/L</th><th>Return</th>
+<th>Holding</th><th>Stock P/L</th><th>FX P/L</th><th>Interaction</th><th>Total P/L</th><th>Peso return</th>
 </tr></thead><tbody>{body}{foot}</tbody></table></div>
 <p class="note" style="margin-top:.8rem">Net FX impact this period: <b><span class="cval" data-mxn="{fmts(T_fx)} MXN"
 data-usd="{fmts(T_fx / RATE)} USD">{fmts(T_fx)} MXN</span></b>
@@ -1214,18 +1225,39 @@ print("  avg-cost jitter: %d posiciones | |eps| medio %.3f%% | Cost total displa
          f"{_tot_cost_disp:,.0f}", f"{tot_cost:,.0f}",
          100 * (_tot_cost_disp / tot_cost - 1)))
 
+def _cls2(v_mxn, v_usd, extra=""):
+    """class + both currencies' sign classes; setCurrency() swaps them (a dollar P/L or return can change sign)."""
+    a, b = _cl(v_mxn), _cl(v_usd)
+    return f"class='{(extra + ' ' + a).strip()}' data-cls-mxn='{a}' data-cls-usd='{b}'"
+
+
 rows = ""
+_H_USD = {"cost": 0.0, "pl": 0.0}                           # TOTAL row, dollar side
 for _, r in latest.iterrows():
-    rc = "pos" if _RET_BY_TK.get(r["ticker"], {}).get("ret_mxn", r["ret"]) >= 0 else "neg"
-    pc = "pos" if r["pm"] >= 0 else "neg"
+    _p = _RET_BY_TK.get(r["ticker"], {})
+    rc = _cls2(_p.get("ret_mxn", r["ret"]), _p.get("ret_usd", _p.get("ret_mxn", r["ret"])))
     _d = DECOMP.get(r["ticker"])
     _is_usd = bool(_d) and not _d["native"]
     _fx_v = _d["fx"] if _is_usd else 0.0
     _stock_v = float(r["pm"]) - _fx_v                       # Stock = Total − FX (reconciles per row)
-    _sc = "pos" if _stock_v >= 0 else "neg"
+    # Dollar view (2026-12-02): cost at each fill's OWN rate -- the walk's per-position cost_usd -- with this row's
+    # avg-cost jitter, so Avg Cost x Shares = Cost holds in dollars too; dollar P/L = value - cost, all of it
+    # "stock" (a dollar holder has no peso leg). Peso cost / today's rate (plain cval) gave Value/Cost = the PESO
+    # return in dollars: HD read +20.6% against its true +4.75%.
+    if _p.get("cost_usd") and float(_p.get("shares") or 0) > 0 and float(r["Costo promedio"]):
+        _k = float(r["shares"]) / float(_p["shares"])                       # display scale (x1.8 here)
+        _ac_usd = float(_p["cost_usd"]) / float(_p["shares"]) * float(r["_ac_j"]) / float(r["Costo promedio"])
+        _cost_usd = _ac_usd * float(r["shares"])                            # the Cost column, jittered like MXN
+        _pl_usd = float(r["value"]) / RATE - float(_p["cost_usd"]) * _k     # on the exact cost, like the peso pm
+    else:                                                   # no walk row: the old translation, flagged by the print
+        _ac_usd, _cost_usd = float(r["_ac_j"]) / RATE, float(r["_cost_j"]) / RATE
+        _pl_usd = float(r["pm"]) / RATE
+        print(f"  ** WARN holdings: {r['ticker']} has no per-fill USD cost in the sidecar -- USD = MXN / today's rate")
+    _H_USD["cost"] += _cost_usd
+    _H_USD["pl"] += _pl_usd
     if _is_usd:
         _fxc = "pos" if _d["fx"] >= 0 else "neg"
-        _fx_cell = f"<span class='{_fxc}'>{cval(_d['fx'], signed=True)}</span>"
+        _fx_cell = f"<span class='{_fxc}'>{cval_usd(_d['fx'], None, signed=True)}</span>"
         _fx_sort = f"{_d['fx']:.2f}"
         _approx = " <span class='muted' title='purchase FX estimated (no trade ledger)'>&asymp;</span>" if _d["approx"] else ""
     else:
@@ -1233,14 +1265,14 @@ for _, r in latest.iterrows():
     # data-s = raw sort keys (currency-independent), read by the sort/filter JS
     rows += (f"<tr><td data-s='{r['ticker']}'>{r['ticker']}{_approx}</td>"
              f"<td data-s='{r['shares']:.4f}'>{fmt_sh(r['shares'])}</td>"
-             f"<td data-s='{r['_ac_j']:.6f}'>{cval(r['_ac_j'], 2)}</td>"
+             f"<td data-s='{r['_ac_j']:.6f}'>{cval_usd(r['_ac_j'], _ac_usd, 2)}</td>"
              f"<td data-s='{r['Precio mercado']:.6f}'>{cval(r['Precio mercado'], 2)}</td>"
-             f"<td data-s='{r['_cost_j']:.2f}'>{cval(r['_cost_j'])}</td>"
+             f"<td data-s='{r['_cost_j']:.2f}'>{cval_usd(r['_cost_j'], _cost_usd)}</td>"
              f"<td data-s='{r['value']:.2f}'>{cval(r['value'])}</td>"
-             f"<td data-s='{_stock_v:.2f}' class='{_sc}'>{cval(_stock_v, signed=True)}</td>"
+             f"<td data-s='{_stock_v:.2f}' {_cls2(_stock_v, _pl_usd)}>{cval_usd(_stock_v, _pl_usd, signed=True)}</td>"
              f"<td data-s='{_fx_sort}'>{_fx_cell}</td>"
-             f"<td data-s='{r['pm']:.2f}' class='{pc}'>{cval(r['pm'], signed=True)}</td>"
-             f"<td data-s='{r['ret']:.6f}' class='{rc}'>{_ret_cell(r['ticker'], r['ret'])}</td></tr>")
+             f"<td data-s='{r['pm']:.2f}' {_cls2(r['pm'], _pl_usd)}>{cval_usd(r['pm'], _pl_usd, signed=True)}</td>"
+             f"<td data-s='{r['ret']:.6f}' {rc}>{_ret_cell(r['ticker'], r['ret'])}</td></tr>")
 
 # ---------- realized P&L since inception (ledger-based, date-aware, FX-decomposed) ----------
 # Ported from the offline cost-basis dashboard so the public page's realized figures
@@ -2219,12 +2251,18 @@ _pnl_disp  = float(tot_val - _tot_cost_disp)
 _ret_unr   = (_pnl_disp / _tot_cost_disp) if _tot_cost_disp else 0.0
 print(f"  unrealized return {_ret_unr*100:+.2f}% (cost {tot_cost/SCALE:,.0f})")
 # holdings TOTAL row (placed in <tfoot> so the sort/filter JS leaves it pinned)
+# dollar side of the TOTAL row = the rows' own dollar cost (each fill's rate), not the peso total / today's rate
+_tot_pl_usd = float(tot_val) / RATE - _H_USD["cost"]
+_ret_unr_usd = _tot_pl_usd / _H_USD["cost"] if _H_USD["cost"] else 0.0
+print(f"  holdings USD: cost {_H_USD['cost']:,.0f} (per-fill rate) vs {_tot_cost_disp / RATE:,.0f} at today's rate | "
+      f"P/L {_tot_pl_usd:+,.0f} USD | return {_ret_unr_usd*100:+.2f}% USD vs {_ret_unr*100:+.2f}% MXN")
 holdings_total = (f"<tr class='h-total'><td>TOTAL</td><td></td><td></td><td></td>"
-    f"<td class='n'>{cval(_tot_cost_disp)}</td><td class='n'>{cval(tot_val)}</td>"
-    f"<td class='n {_cl(stock_tot)}'>{cval(stock_tot, signed=True)}</td>"
-    f"<td class='n {_cl(fx_tot)}'>{cval(fx_tot, signed=True)}</td>"
-    f"<td class='n {_cl(_pnl_disp)}'>{cval(_pnl_disp, signed=True)}</td>"
-    f"<td class='n {_cl(_ret_unr)}'>{_ret_unr*100:+.2f}%</td></tr>")
+    f"<td class='n'>{cval_usd(_tot_cost_disp, _H_USD['cost'])}</td><td class='n'>{cval(tot_val)}</td>"
+    f"<td {_cls2(stock_tot, _tot_pl_usd, 'n')}>{cval_usd(stock_tot, _tot_pl_usd, signed=True)}</td>"
+    f"<td class='n {_cl(fx_tot)}'>{cval_usd(fx_tot, None, signed=True)}</td>"
+    f"<td {_cls2(_pnl_disp, _tot_pl_usd, 'n')}>{cval_usd(_pnl_disp, _tot_pl_usd, signed=True)}</td>"
+    f"<td {_cls2(_ret_unr, _ret_unr_usd, 'n')}><span class=\"cval\" data-mxn=\"{_ret_unr*100:+.2f}%\" "
+    f"data-usd=\"{_ret_unr_usd*100:+.2f}%\">{_ret_unr*100:+.2f}%</span></td></tr>")
 
 # ---------- currency-toggle JavaScript ----------
 def _arr(s): return ",".join(f"{v:.0f}" for v in s)
@@ -2341,6 +2379,9 @@ function setCurrency(c){
   if(c!=='usd')c='mxn';
   CUR=c;
   document.querySelectorAll('.cval').forEach(function(e){e.textContent=e.dataset[c];});
+  // a cell whose SIGN can differ by currency (dollar P/L, dollar return) carries both colours (2026-12-02)
+  document.querySelectorAll('[data-cls-usd]').forEach(function(e){
+    e.classList.remove('pos','neg');e.classList.add(c==='usd'?e.dataset.clsUsd:e.dataset.clsMxn);});
   document.querySelectorAll('.ccy-toggle button').forEach(function(b){
     var on=b.dataset.cur===c;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false');});
   // per-viewer convenience only (never shared, never read back by anything else); private windows may refuse it
