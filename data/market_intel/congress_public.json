@@ -1,16 +1,16 @@
 {
  "as_of": "2026-12-02",
- "built": "2026-12-03T10:19:03",
+ "built": "2026-12-04T08:00:49",
  "coverage": {
   "house": {
    "source": "House Clerk PTR filings (official)",
-   "since": "2026-05-17",
-   "filings_parsed": 243,
+   "since": "2026-05-18",
+   "filings_parsed": 244,
    "needs_ocr": 2,
    "ocr_filled_from_mirror": 2871,
    "parse_fail": 0,
    "parse_rate_text_pdfs": 1.0,
-   "rows": 5016,
+   "rows": 5017,
    "comp_rows": 0,
    "date_anomalies": 3,
    "unmatched_districts": []
@@ -18,7 +18,7 @@
   "senate": {
    "status": "mirror",
    "source": "open dataset austin-starks/congressional-stock-trades (built from official Senate eFD filings; validated 99.6% vs our own House parse, 2026-10-23)",
-   "generatedAt": "2026-12-03T08:57:10.381Z",
+   "generatedAt": "2026-12-04T06:16:23.767Z",
    "processedAt": "2026-12-03T08:51:21.376Z",
    "rows": 1734
   },
@@ -511,59 +511,52 @@
   "28d": [
    {
     "sector": "Communication Services",
-    "buy": 152500,
-    "sell": 977000,
-    "n": 59,
-    "net": -824500
+    "buy": 80000,
+    "sell": 840500,
+    "n": 39,
+    "net": -760500
    },
    {
     "sector": "Financial Services",
-    "buy": 161000,
-    "sell": 777000,
-    "n": 55,
-    "net": -616000
+    "buy": 72000,
+    "sell": 664500,
+    "n": 37,
+    "net": -592500
    },
    {
     "sector": "Industrials",
-    "buy": 257500,
-    "sell": 671000,
-    "n": 59,
-    "net": -413500
-   },
-   {
-    "sector": "Consumer Defensive",
-    "buy": 225500,
-    "sell": 411000,
-    "n": 54,
-    "net": -185500
-   },
-   {
-    "sector": "Consumer Cyclical",
-    "buy": 273500,
-    "sell": 442000,
-    "n": 69,
-    "net": -168500
+    "buy": 128500,
+    "sell": 510000,
+    "n": 33,
+    "net": -381500
    },
    {
     "sector": "Technology",
-    "buy": 765500,
-    "sell": 903500,
-    "n": 151,
-    "net": -138000
+    "buy": 403500,
+    "sell": 678500,
+    "n": 94,
+    "net": -275000
+   },
+   {
+    "sector": "Consumer Defensive",
+    "buy": 120500,
+    "sell": 363000,
+    "n": 39,
+    "net": -242500
    },
    {
     "sector": "Healthcare",
-    "buy": 435000,
-    "sell": 548000,
-    "n": 93,
-    "net": -113000
+    "buy": 136500,
+    "sell": 312500,
+    "n": 50,
+    "net": -176000
    },
    {
     "sector": "Real Estate",
-    "buy": 202000,
-    "sell": 120500,
-    "n": 26,
-    "net": 81500
+    "buy": 145500,
+    "sell": 32000,
+    "n": 13,
+    "net": 113500
    },
    {
     "sector": "Energy",
@@ -573,11 +566,11 @@
     "net": -81000
    },
    {
-    "sector": "Basic Materials",
-    "buy": 64500,
-    "sell": 88000,
-    "n": 16,
-    "net": -23500
+    "sector": "Consumer Cyclical",
+    "buy": 96000,
+    "sell": 144500,
+    "n": 27,
+    "net": -48500
    },
    {
     "sector": "Utilities",
@@ -585,6 +578,13 @@
     "sell": 48500,
     "n": 7,
     "net": -16500
+   },
+   {
+    "sector": "Basic Materials",
+    "buy": 48500,
+    "sell": 40000,
+    "n": 8,
+    "net": 8500
    }
   ],
   "91d": [
@@ -605,9 +605,9 @@
    {
     "sector": "Technology",
     "buy": 3510500,
-    "sell": 5722000,
-    "n": 443,
-    "net": -2211500
+    "sell": 5714000,
+    "n": 442,
+    "net": -2203500
    },
    {
     "sector": "Communication Services",
@@ -640,9 +640,9 @@
    {
     "sector": "Consumer Defensive",
     "buy": 622500,
-    "sell": 1529000,
-    "n": 127,
-    "net": -906500
+    "sell": 1561500,
+    "n": 128,
+    "net": -939000
    },
    {
     "sector": "Basic Materials",
@@ -1526,6 +1526,27 @@
   }
  ],
  "rows": [
+  {
+   "member": "Debbie Dingell",
+   "party": "D",
+   "state_dst": "MI06",
+   "ticker": "KO",
+   "asset": "Coca-Cola Company (KO)",
+   "asset_type": "ST",
+   "direction": "S",
+   "owner": "self",
+   "tx_date": "2026-11-23",
+   "filed_date": "2026-12-02",
+   "lag_days": 9,
+   "sector": "Consumer Defensive",
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$15K-50K"
+  },
   {
    "member": "David McCormick",
    "party": "R",
@@ -54095,27 +54116,6 @@
    "sector": "Healthcare",
    "jur": null,
    "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf",
-   "comp": false,
-   "status": "New",
-   "spouse_over": false,
-   "chamber": "House",
-   "amount": "$1K-15K"
-  },
-  {
-   "member": "Jonathan L. Jackson",
-   "party": "D",
-   "state_dst": "IL01",
-   "ticker": "VSAT",
-   "asset": "ViaSat, Inc. - Common Stock (VSAT)",
-   "asset_type": "ST",
-   "direction": "S-partial",
-   "owner": "JT",
-   "tx_date": "2026-08-28",
-   "filed_date": "2026-09-03",
-   "lag_days": 6,
-   "sector": "Technology",
-   "jur": null,
-   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035370.pdf",
    "comp": false,
    "status": "New",
    "spouse_over": false,
