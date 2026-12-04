@@ -1,17 +1,17 @@
 {
  "edition": "official",
- "run_date": "2026-12-02",
+ "run_date": "2026-12-04",
  "month": "2026-12",
  "first_official": "2026-11-01",
  "summary": [
-  "Equity medians (geometric, nominal USD) put Europe at 8.1 (n=4) and EM at 8.0 (n=7), well above US large cap at 6.0 (n=8); Japan sits at 6.4 (n=4), global equity 6.8 (n=6).",
-  "Bond medians rise along the risk ladder with little dispersion: cash 3.7, intermediate Treasuries 4.9 (IQR 24bp), IG 5.4 (23bp), high yield 5.9 (27bp), nearly matching US large cap's 6.0.",
-  "Private equity carries the highest median in the table, 9.7 (n=5), with private credit at 7.0 (n=4); commodities sit at 5.7 (n=7) and hedge funds 5.5 (n=4).",
-  "Ranked by IQR among rows with n≥4, the widest disagreements are EM equity 250bp, commodities 171bp, US small cap 165bp, private equity 155bp and private credit 127bp; UK equity's 270bp rests on three publishers.",
-  "Among n≥4 rows, this site's LTCMA sits furthest below the median on commodities (3.5 vs 5.7) and US high yield (5.0 vs 5.9); cash, intermediate Treasuries and IG each run 40bp lower.",
-  "Other large gaps rest on thin samples: this site's LTCMA runs 186bp below on UK equity and 108bp below on China equity (n=3 each), and 170bp above the lone published gold figure (n=1).",
-  "Prediction markets put a 25bp hike at the next FOMC at 93.5-94.7% and zero 2026 cuts at 99.1-99.2%, contradicting Goldman Sachs AM's easing-based soft landing; BlackRock Investment Institute, Invesco and Mercer anticipate tightening.",
-  "A 2026 US recession trades at 1.5-1.6% (Kalshi, Polymarket), consistent with expansion calls from Robeco, Goldman Sachs AM, UBS GWM CIO and Mercer; covering only 2026, it does not test PIMCO's default-cycle call."
+  "Equities (geometric, nominal USD): US large cap has the lowest equity median, 6.0 (n=8, range 1.7-7.6), below Japan 6.4 (n=4), global equity 6.8 (n=6), EM 8.0 (n=7) and Europe 8.1 (n=4).",
+  "Fixed income shows the tightest agreement: US intermediate Treasuries 4.9 (n=8, IQR 24bp), IG 5.4 (n=6, IQR 23bp), high yield 5.9 (n=8, IQR 27bp), EM USD sovereigns 5.8 (n=9); cash 3.7 (n=6).",
+  "Alternatives: private equity has the highest median of any row, 9.7 (n=5); private credit 7.0 (n=4), commodities 5.7 (n=7), hedge funds 5.5 (n=4); PIMCO's high-conviction direct-lending underweight is the lone negative private-credit stance.",
+  "Widest disagreements, ranked by IQR among rows with n>=4: EM equity 250bp (n=7), commodities 171bp (n=7), US small cap 165bp (n=6), private equity 155bp (n=5). UK equity's 270bp rests on three publishers.",
+  "This site's LTCMA differs most on commodities, 3.5 vs median 5.7 (220bp below, n=7); smaller samples: UK equity 7.0 vs 8.9 (n=3), China 7.4 vs 8.5 (n=3), gold 3.3 vs one publisher's 1.6.",
+  "This site's LTCMA sits below the median on US high yield (5.0 vs 5.9, n=8) and by 40bp each on IG (5.0 vs 5.4), intermediate Treasuries (4.5 vs 4.9) and cash (3.3 vs 3.7).",
+  "Kalshi and Polymarket price a 25bp hike at the next FOMC at 93.4-94.5% and zero cuts this year at 99.3-99.4%, matching BlackRock Investment Institute's and Invesco's hike calls, not Goldman Sachs AM's easing.",
+  "A US recession starting this year is priced at 1.5% (Kalshi) and 1.8% (Polymarket), consistent with Goldman Sachs AM's soft landing; with weeks left, the contract cannot test PIMCO's late-cycle credit call."
  ],
  "publishers": [
   {
@@ -776,7 +776,7 @@
     "stance": "underweight",
     "conv": "medium",
     "view_only": true,
-    "why": "US equities broadly: author anticipates allocators rotating away; AI tailwinds persist but underlying economic resilience looks increasingly doubtful."
+    "why": "US equities broadly. Author anticipates rotation away as non-US relative performance improves; AI tailwinds persist but US economic resilience looks doubtful."
    },
    "A17": {
     "stance": "overweight",
@@ -2883,9 +2883,9 @@
    },
    "A16": {
     "stance": "underweight",
-    "conv": "medium",
+    "conv": "high",
     "view_only": true,
-    "why": "Core conviction that the dollar likely weakens, framed by the deficits-and-diversification theme as a structural shift."
+    "why": "Labeled a core conviction: US dollar likely to weaken; theme framed as dollar, deficits and diversification amid structural shifts."
    },
    "A19": {
     "stance": "neutral",
@@ -3258,7 +3258,7 @@
     "stance": "overweight",
     "conv": "low",
     "view_only": true,
-    "why": "Hedged: rising Japanese rates under policy normalization could help the yen strengthen against the dollar and other currencies."
+    "why": "Hedged call: rising Japanese rates under policy normalization could help strengthen the yen versus the dollar and other currencies."
    },
    "A23": {
     "stance": "overweight",
@@ -3923,18 +3923,18 @@
     "down": 3,
     "flat": 1
    },
-   "headline": "US large cap: AI earnings growth versus valuation drag and a thin risk premium; figures span 1.7-7.6%.",
+   "headline": "US large cap median 6.0 (n=8): AI-driven earnings growth versus valuation reversion, with Ninety One's 1.7 the outlier.",
    "bull": {
     "publishers": [
      "BNY Investments",
-     "Fidelity International",
-     "T. Rowe Price",
      "AQR",
+     "T. Rowe Price",
+     "Fidelity International",
      "Goldman Sachs AM",
      "BlackRock Investment Institute"
     ],
-    "argument": "BNY Investments (valuations held constant) and Fidelity International (net of a margin drag) build in AI-boosted earnings or revenue growth plus income. Goldman Sachs AM cites large-cap earnings power and sustained AI capex; BlackRock Investment Institute turned overweight on broadening AI adoption. AQR's figure is real return plus inflation; T. Rowe Price still flags elevated valuations.",
-    "data_used": "AI-boosted earnings and revenue growth, dividends and share repurchases, real GDP and inflation; constant valuations (BNY Investments); local real return plus expected inflation (AQR)."
+    "argument": "BNY Investments' 7.6, the high end, holds multiples constant and adds AI-boosted earnings-share growth; Fidelity International credits AI-driven revenue, dividends and buybacks; AQR's figure is a valuation-based real return plus inflation; T. Rowe Price sits above the median despite trimming on valuations. Goldman Sachs AM and BlackRock Investment Institute are overweight on mega-cap earnings and broadening AI adoption.",
+    "data_used": "AI-boosted earnings and revenue growth, buybacks, constant valuation multiples (BNY Investments), real-return-plus-inflation building blocks (AQR)."
    },
    "bear": {
     "publishers": [
@@ -3946,10 +3946,10 @@
      "Lazard",
      "Amundi"
     ],
-    "argument": "Invesco sees material valuation drag despite AI and repurchase support; Ninety One's figure, a new record low, is driven down by revaluation. Vanguard says high valuations temper returns; State Street includes a multiple-change term. PIMCO sees a near-zero equity risk premium versus bonds, without calling a correction; Lazard doubts US resilience and expects rotation away. Amundi is underweight.",
-    "data_used": "Starting valuations and valuation-change terms (Invesco, Ninety One, State Street, Vanguard); equity risk premium versus bond Sharpe ratios (PIMCO); US macro resilience (Lazard)."
+    "argument": "Starting valuations dominate: Ninety One's 1.7, a record low in its series, reflects one of the largest negative revaluation effects; Invesco keeps a material valuation drag despite AI and buyback support; Vanguard says high valuations temper stronger earnings. PIMCO sees an equity risk premium near zero versus bonds; Lazard expects rotation toward non-US markets; Amundi is underweight.",
+    "data_used": "Starting valuations and multiple-change terms (State Street, Invesco, Ninety One), equity risk premium versus bond yields, relative non-US performance."
    },
-   "what_to_watch": "Whether AI-driven EPS growth keeps pace with multiples, or a thin equity risk premium versus Treasury yields forces multiple compression."
+   "what_to_watch": "Whether AI-driven earnings growth outruns multiple compression: forward EPS revisions, profit margins, and the earnings yield relative to Treasury yields."
   },
   {
    "asset": "US_SmallCap",
@@ -3962,7 +3962,7 @@
     "down": 0,
     "flat": 0
    },
-   "headline": "US small cap: 165bp IQR as houses differ on overall US returns and on any small-cap premium.",
+   "headline": "US small cap median 6.5 (n=6), IQR 165bp: the split is whether a size premium exists.",
    "bull": {
     "publishers": [
      "BNY Investments",
@@ -3970,8 +3970,8 @@
      "Vanguard",
      "Goldman Sachs AM"
     ],
-    "argument": "Vanguard and AQR rank small caps above their own large-cap figures; AQR adds US inflation to a small-cap local real return. BNY Investments' level tracks its high broad-US figure, though it assigns little size premium because companies remain private longer. Goldman Sachs AM is overweight on valuations, expected rate cuts, accelerating earnings and dealmaking.",
-    "data_used": "Relative valuations and earnings acceleration (Goldman Sachs AM), local real return plus inflation (AQR), factor model with a weak size premium (BNY Investments), expected rate cuts."
+    "argument": "AQR and Vanguard place small caps above their own large-cap figures; BNY Investments' 7.5, the high end, reflects a high broad-equity base rather than a size premium, which it calls weak, leaving small caps slightly below that base. Goldman Sachs AM is overweight on valuations, expected rate cuts, accelerating earnings and reviving deal activity.",
+    "data_used": "Own large-cap baselines plus size-premium assumptions; relative valuations, rate-cut expectations and M&A revival (Goldman Sachs AM)."
    },
    "bear": {
     "publishers": [
@@ -3979,10 +3979,10 @@
      "Invesco",
      "T. Rowe Price"
     ],
-    "argument": "State Street and Invesco rank small caps below their own large-cap figures; Invesco cites lower long-term earnings growth despite a smaller valuation drag. T. Rowe Price selectively upgraded its valuation-anchored view but stays below the median, over a shorter horizon. No publisher is underweight.",
-    "data_used": "Dividend yield, real earnings growth and multiple-change building blocks (State Street); lower long-term earnings growth (Invesco); valuation anchoring (T. Rowe Price)."
+    "argument": "All three place small caps below their own large-cap numbers. State Street's 5.0, the low end, comes from dividend, earnings-growth and multiple-change blocks; Invesco improved on a smaller valuation drag, but lower long-term earnings growth keeps it behind mid caps; T. Rowe Price upgraded selectively yet stays valuation-anchored, on a shorter horizon than most peers.",
+    "data_used": "Dividend yield, long-term earnings growth and valuation-change building blocks; lower assumed earnings growth for smaller companies."
    },
-   "what_to_watch": "Realized small-cap versus large-cap earnings growth and relative valuation changes, the inputs on which houses ranking small caps above or below large caps differ."
+   "what_to_watch": "Small-cap earnings growth and interest coverage relative to large caps; Goldman Sachs AM's rate-cut leg faces a 25bp hike priced at 93.4-94.5% across venues for the next FOMC."
   },
   {
    "asset": "EM_Eq",
@@ -3995,7 +3995,7 @@
     "down": 0,
     "flat": 0
    },
-   "headline": "EM equity: every stated stance is overweight, yet figures span 3.7-8.8% with a 250bp IQR.",
+   "headline": "EM equity: 250bp IQR, widest among rows with four or more publishers; stances all positive, numbers split.",
    "bull": {
     "publishers": [
      "Robeco",
@@ -4007,8 +4007,8 @@
      "Amundi",
      "CIBC Asset Management"
     ],
-    "argument": "Robeco and T. Rowe Price, the highest figures, both on a shorter horizon, cite growing middle powers and rebounding earnings momentum respectively; BNY Investments sees the largest real-GDP boost to earnings plus a weaker dollar. Goldman Sachs AM, Mercer and BlackRock Investment Institute cite cheap valuations, solid fundamentals and AI; Amundi and CIBC Asset Management are overweight.",
-    "data_used": "Real GDP and earnings growth, forward earnings revisions, valuation discount to the US, weaker-dollar currency gains, light investor positioning."
+    "argument": "Robeco's 8.8, the high end, rests on broader EM return drivers; T. Rowe Price cites rebounding earnings momentum (both shorter horizons); BNY Investments adds the largest real-GDP lift to earnings plus modest dollar weakness. Goldman Sachs AM, Mercer and BlackRock Investment Institute are overweight on valuation discounts and earnings; Amundi and CIBC Asset Management are also overweight.",
+    "data_used": "Forward-earnings revisions, real GDP growth feeding earnings, weaker-dollar currency gains, valuation discount to the US."
    },
    "bear": {
     "publishers": [
@@ -4016,10 +4016,10 @@
      "Vanguard",
      "Invesco"
     ],
-    "argument": "Ninety One's negative revaluation term puts its hedged figure in the lowest quartile of its own history. Vanguard lifted its view as valuations eased and fundamentals improved but flags EM as the most volatile equity class. Invesco's broadly unchanged figure leans on currency support and dividends, contingent on earnings delivery and country valuations. None is underweight.",
-    "data_used": "Revaluation from starting multiples (Ninety One); valuation trend and volatility (Vanguard); currency, dividends, earnings delivery and country valuations (Invesco)."
+    "argument": "Ninety One's 3.7, the low end, is a hedged return in the lowest quartile of its own history after negative revaluation; Vanguard raised its estimate on moderating valuations and stronger fundamentals but stays low and flags the highest equity volatility; Invesco is little changed, with outcomes hinging on earnings delivery and country valuations, supported by currency and dividends.",
+    "data_used": "Hedged returns and revaluation from current multiples (Ninety One); volatility; earnings delivery, country valuations, currency and dividends (Invesco)."
    },
-   "what_to_watch": "EM earnings delivery against forward estimates and the dollar's path; Goldman Sachs AM's case also leans on Fed cuts, while markets price a next-meeting 25bp hike at 93.5-94.7%."
+   "what_to_watch": "EM forward earnings revisions relative to the US, the dollar's trend, and whether the valuation discount to US equities narrows."
   },
   {
    "asset": "US_IG_Corp",
@@ -4032,15 +4032,15 @@
     "down": 1,
     "flat": 0
    },
-   "headline": "US IG: tight 23bp IQR, range 4.1-5.7%, but stances split on AI-issuance-driven spread widening.",
+   "headline": "US IG: 23bp IQR around 5.4 (n=6); the stance split is over spreads, with AI-financing supply the swing factor.",
    "bull": {
     "publishers": [
      "Ninety One",
      "Vanguard",
      "Goldman Sachs AM"
     ],
-    "argument": "Vanguard's credit returns rose with higher yields and wider spreads; for Ninety One, higher Treasury yields outweigh tighter spreads even with spreads reverting to a longer-run average. Goldman Sachs AM sees selective value, especially banks, for income on mid-cycle fundamentals and rate cuts, while cautious on utilities.",
-    "data_used": "Higher starting Treasury yields and carry, spread-reversion assumptions, sector selection (banks) and mid-cycle credit fundamentals."
+    "argument": "Higher numbers come from yields: Ninety One's 5.7, the high end, rose because higher Treasury yields outweighed tighter spreads, even assuming spreads revert to a longer-run average; Vanguard cites higher yields and wider spreads. Goldman Sachs AM is overweight for income, seeing selective value in banks, mid-cycle fundamentals and support from rate cuts, while cautious on utilities.",
+    "data_used": "Starting Treasury yields, current spread carry, spread-reversion assumptions; bank credit fundamentals (Goldman Sachs AM)."
    },
    "bear": {
     "publishers": [
@@ -4048,10 +4048,10 @@
      "AQR",
      "BlackRock Investment Institute"
     ],
-    "argument": "BlackRock Investment Institute (region unspecified) holds a high-conviction long-term underweight, expecting AI-financing issuance to widen spreads, while neutral short term on tight spreads. T. Rowe Price expects modest spread widening to offset part of the higher carry over its shorter horizon. AQR's figure is a real return plus expected inflation.",
-    "data_used": "Tight starting spreads, expected spread widening, AI-related issuance supply (BlackRock Investment Institute), real-return-plus-inflation model (AQR)."
+    "argument": "T. Rowe Price's 4.1, the low end on a shorter horizon, assumes modest spread widening from tight levels partly offsets higher carry; AQR's figure is a modeled real return plus inflation. BlackRock Investment Institute is underweight long-term IG (region unspecified), expecting AI-financing issuance to widen spreads, and only neutral short term given tight spreads.",
+    "data_used": "Spread-widening assumptions from tight levels, AI-related issuance supply, real-return-plus-inflation model (AQR)."
    },
-   "what_to_watch": "IG spreads as AI-related issuance grows: widening from tight levels favors the lower side; stable spreads let higher starting yields carry the higher figures."
+   "what_to_watch": "IG option-adjusted spreads against their long-run average, and the pace of AI-linked corporate bond issuance."
   },
   {
    "asset": "US_HighYield",
@@ -4064,7 +4064,7 @@
     "down": 2,
     "flat": 0
    },
-   "headline": "US high yield: 27bp IQR around a 5.9% median, but stances split on rising defaults versus carry.",
+   "headline": "US high yield: 27bp IQR around 5.9 (n=8), yet PIMCO and Goldman Sachs AM read defaults oppositely.",
    "bull": {
     "publishers": [
      "Ninety One",
@@ -4072,8 +4072,8 @@
      "Goldman Sachs AM",
      "UBS GWM CIO"
     ],
-    "argument": "Goldman Sachs AM cites solid interest coverage, limited defaults, a better ratings mix and steady demand; UBS GWM CIO (region unspecified) likes the carry. BNY Investments nets defaults as a share of projected spread, assuming spreads widen toward their long-run median; Ninety One's figure rose with Treasury yields, though tight spreads and defaults keep it below historic norms.",
-    "data_used": "High starting yields and carry, interest coverage, default trends, ratings mix and demand; defaults set as a share of projected spread (BNY Investments)."
+    "argument": "Higher numbers rest on starting yield: Ninety One's 6.3, the high end, rose with Treasury yields despite tight spreads and default losses; BNY Investments nets defaults from yield even assuming spreads widen. Goldman Sachs AM cites strong interest coverage, contained defaults, a better ratings mix and M&A; UBS GWM CIO is overweight for carry (region unspecified).",
+    "data_used": "All-in yields after higher Treasury yields; interest coverage, default and ratings-mix trends; M&A demand; carry."
    },
    "bear": {
     "publishers": [
@@ -4083,10 +4083,10 @@
      "PIMCO",
      "Amundi"
     ],
-    "argument": "PIMCO reads tight spreads as complacent while defaults climb and AI threatens leveraged legacy-industry borrowers; Amundi is also underweight. State Street adjusts yields and spreads for expected default probability; T. Rowe Price expects spread widening to offset part of the carry over a shorter horizon; AQR's figure is a real return plus inflation.",
-    "data_used": "Default-probability adjustments (State Street), spread-widening path (T. Rowe Price), rising defaults and AI disruption of levered issuers (PIMCO), real-return-plus-inflation model (AQR)."
+    "argument": "AQR's 5.0, the low end, is a modeled real return plus inflation; State Street adjusts yields and spreads for default probability; T. Rowe Price, on a shorter horizon, expects spread widening to absorb part of the carry. PIMCO is underweight low-quality cyclical credit, arguing tight spreads understate rising defaults and AI disruption of indebted legacy-sector borrowers; Amundi is underweight.",
+    "data_used": "Default-probability adjustments, spread-widening assumptions from tight levels, rising default trends and AI disruption risk (PIMCO)."
    },
-   "what_to_watch": "High-yield default and loss rates among lower-quality cyclical and AI-exposed issuers versus spread levels: rising defaults with spreads still tight would support the lower side."
+   "what_to_watch": "Speculative-grade default and recovery rates against spread levels; whether spreads widen toward long-run medians, as BNY Investments assumes, or stay tight."
   },
   {
    "asset": "Commodities",
@@ -4099,7 +4099,7 @@
     "down": 0,
     "flat": 1
    },
-   "headline": "Commodities: 171bp IQR, range 2.3-6.7%; futures-premium models versus roll-return and dollar building blocks.",
+   "headline": "Commodities: 171bp IQR (n=7), second-widest among rows with n>=4, split between a futures risk premium and inflation-and-dollar building blocks.",
    "bull": {
     "publishers": [
      "AQR",
@@ -4107,8 +4107,8 @@
      "Robeco",
      "UBS GWM CIO"
     ],
-    "argument": "AQR assumes a long-run futures excess return over cash plus the expected real cash return; Invesco cites direct inflation and supply-shock sensitivity; Robeco ties outcomes to conflicts and the dollar. UBS GWM CIO is overweight broad commodities and copper on structural demand from grid build-out, data centers and electrification, as a diversifier and supply-risk hedge.",
-    "data_used": "Futures excess return over cash plus real cash return (AQR); inflation and supply-shock sensitivity (Invesco); electrification and data-center demand (UBS GWM CIO)."
+    "argument": "AQR's 6.7, the high end, assumes futures earn a long-run excess return over cash plus the real cash return; Invesco stresses direct exposure to inflation and supply shocks; Robeco, on a shorter horizon, ties outcomes to conflicts and the dollar. UBS GWM CIO is overweight broad commodities and copper on structural demand from power grids, data centers and electrification.",
+    "data_used": "Long-run futures excess return over cash, real cash yield, inflation and supply-shock sensitivity, electrification-driven metals demand."
    },
    "bear": {
     "publishers": [
@@ -4116,10 +4116,10 @@
      "State Street",
      "T. Rowe Price"
     ],
-    "argument": "State Street builds its figure from US inflation and dollar forecasts, futures roll return and positioning, plus collateral return. BNY Investments sees a low long-run return with high volatility, little changed, without stating drivers; T. Rowe Price gives no asset-specific rationale. No publisher is underweight.",
-    "data_used": "Inflation and dollar forecasts, futures roll return and positioning, collateral return (State Street); no stated drivers from BNY Investments or T. Rowe Price."
+    "argument": "BNY Investments' 2.3, the low end, is little changed and its drivers are not explained; State Street builds from US inflation and dollar-index forecasts, futures roll return, positioning and collateral return; T. Rowe Price, on a shorter horizon, gives no asset-specific rationale. Two of the three lower numbers come without a documented rationale.",
+    "data_used": "US inflation and dollar-index forecasts, futures roll return, positioning and collateral return (State Street); others undocumented."
    },
-   "what_to_watch": "Realized futures roll yield and the dollar's path, the inputs behind State Street's lower figure, against whether a futures excess return over cash materializes as AQR assumes."
+   "what_to_watch": "Realized commodity futures excess return over T-bills, split into spot and roll yield, plus the dollar index and copper demand from grid and data-center build-out."
   },
   {
    "asset": "Global_Govt_Bonds",
@@ -4132,26 +4132,26 @@
     "down": 1,
     "flat": 0
    },
-   "headline": "Global govt bonds: PIMCO's highest-conviction overweight versus BNY Investments' fiscal-strain underweight; figures span only 4.8-5.3%.",
+   "headline": "Global govt bonds: 39bp IQR (n=4), but stances clash; PIMCO's highest-conviction overweight versus BNY Investments' fiscal-strain underweight.",
    "bull": {
     "publishers": [
      "Robeco",
      "Ninety One",
      "PIMCO"
     ],
-    "argument": "PIMCO's highest-conviction view: out-of-sync business cycles and divergent central-bank paths offer diversification plus country and curve opportunities from attractive starting yields. Robeco says higher yields improved hedged sovereign returns while cautioning they are not riskless; Ninety One's hedged composite sits mid-range versus its history. Both figures are stated as USD-hedged.",
-    "data_used": "Starting yields, cross-country cycle and policy divergence, curve positioning; USD-hedged returns (Robeco, Ninety One)."
+    "argument": "Both higher numbers, 5.3 each from Robeco and Ninety One, are USD-hedged developed sovereign composites; Robeco credits higher yields, with caveats, and Ninety One places sovereign returns near the center of their history. PIMCO's highest-conviction overweight rests on desynchronized cycles and diverging policy creating country and curve opportunities at attractive starting yields.",
+    "data_used": "USD-hedged developed sovereign composites, starting yields, cross-country divergence in cycles and monetary policy."
    },
    "bear": {
     "publishers": [
-     "Fidelity International",
      "Invesco",
+     "Fidelity International",
      "BNY Investments"
     ],
-    "argument": "BNY Investments is underweight, citing fiscal strain and preferring real assets and private markets for diversification. Invesco and Fidelity International build income-driven figures from current yields that land below the median; Fidelity International is nonetheless overweight, expecting sovereigns to diversify in recessionary shocks. Neither note states a hedging basis.",
-    "data_used": "Current yield curves as the income driver (Invesco, Fidelity International); sovereign fiscal strain and risk-adjusted comparison with real assets (BNY Investments)."
+    "argument": "Invesco and Fidelity International build mainly from starting yields as income; Fidelity is overweight for recession diversification even though its number sits below the median, so this side is not uniformly negative. BNY Investments is underweight, arguing fiscal strain makes sovereign debt less attractive risk-adjusted and pointing to real assets and private markets for diversification.",
+    "data_used": "Starting government bond yields as the income driver; fiscal-strain assessment (BNY Investments)."
    },
-   "what_to_watch": "Fiscal-supply pressure on DM term premia versus recession-driven duration rallies and cross-country policy divergence; also whether the lower figures share the higher side's USD-hedged basis."
+   "what_to_watch": "Developed-market term premia and fiscal deficits, and whether sovereigns rally in the next equity drawdown, as Fidelity International's and PIMCO's diversification cases require."
   },
   {
    "asset": "Private_Equity",
@@ -4164,7 +4164,7 @@
     "down": 0,
     "flat": 0
    },
-   "headline": "Private equity: illiquidity-premium models versus fee-netted, levered public-equity equivalence; 155bp IQR, range 6.6-10.5%.",
+   "headline": "Private equity: highest median, 9.7 (n=5), but a 155bp IQR over whether an illiquidity premium survives fees.",
    "bull": {
     "publishers": [
      "BNY Investments",
@@ -4172,18 +4172,18 @@
      "UBS GWM CIO",
      "CIBC Asset Management"
     ],
-    "argument": "BNY Investments layers a large illiquidity premium on public-equity factor exposure, citing private capital's role in financing AI and infrastructure. T. Rowe Price makes it its top forecast (shorter horizon) on the illiquidity premium and active management. UBS GWM CIO favors operationally focused private equity and secondaries to broaden growth sources; CIBC Asset Management is overweight.",
-    "data_used": "Public-equity factor exposure plus an illiquidity premium; active management; private-capital demand from AI and infrastructure."
+    "argument": "BNY Investments' 10.5, the high end, adds a strong illiquidity premium to public-equity factor exposure, with private capital funding AI-driven innovation and infrastructure; T. Rowe Price, on a shorter horizon, cites the illiquidity premium and active management. UBS GWM CIO is overweight operationally focused private equity and secondaries; CIBC Asset Management is also overweight.",
+    "data_used": "Public-equity factor exposure plus illiquidity premium; Cambridge Associates global PE index (T. Rowe Price); AI and infrastructure funding demand."
    },
    "bear": {
     "publishers": [
      "AQR",
      "State Street"
     ],
-    "argument": "AQR runs a levered dividend discount model for US private equity, net of fees; cheaper debt and multiple expansion lifted its estimate, yet it sets the range floor. State Street extrapolates historical fund performance, which after fees roughly matches leverage-adjusted listed equities. Neither is underweight.",
-    "data_used": "Levered dividend discount model net of fees (AQR); historical fund returns benchmarked to leverage-adjusted listed equity (State Street)."
+    "argument": "AQR's 6.6, the low end, values US buyouts with a levered dividend-discount model net of high fees, even after lower debt costs and multiple expansion lifted it; State Street extrapolates historical fund performance, which it finds roughly in line with leverage-adjusted listed equities after fees. Neither adds an explicit illiquidity premium.",
+    "data_used": "Levered dividend-discount model on US buyouts net of fees (AQR); historical fund returns versus leverage-adjusted listed equity (State Street)."
    },
-   "what_to_watch": "Net-of-fee private equity returns versus leverage-adjusted public equity: whether an illiquidity premium survives fees, financing costs and exit multiples."
+   "what_to_watch": "Realized net-of-fee buyout returns against leverage-adjusted public equity, plus exit and distribution activity and buyout financing costs."
   },
   {
    "asset": "Private_Credit",
@@ -4196,7 +4196,7 @@
     "down": 1,
     "flat": 0
    },
-   "headline": "Private credit: broad overweights versus PIMCO's high-conviction underweight on direct-lending stress; range 5.0-9.2%.",
+   "headline": "Private credit: 7.0 median (n=4), 127bp IQR; PIMCO's high-conviction underweight on direct lending faces broad overweights.",
    "bull": {
     "publishers": [
      "T. Rowe Price",
@@ -4206,8 +4206,8 @@
      "Amundi",
      "CIBC Asset Management"
     ],
-    "argument": "T. Rowe Price (top figure, shorter horizon) cites an illiquidity premium and structural demand for private capital; State Street's senior-debt figure is net of fees. Goldman Sachs AM sees a yield pickup over public credit and historically lower defaults than syndicated loans; BlackRock Investment Institute sees AI financing favoring selective lenders. Amundi and CIBC Asset Management are overweight.",
-    "data_used": "Yield pickup over public credit, illiquidity premium, default history versus syndicated loans, structural and AI-related demand for private lending."
+    "argument": "T. Rowe Price's 9.2, the high end on a shorter horizon, cites an illiquidity premium and structural demand for private capital. Goldman Sachs AM sees a yield pickup over public credit with lower historical defaults than syndicated loans; BlackRock Investment Institute expects AI financing to reward selective lenders; Amundi and CIBC Asset Management are also overweight.",
+    "data_used": "Cliffwater Direct Lending benchmark, illiquidity premium, yield spread over public credit, default history versus syndicated loans; net-of-fee senior debt (State Street)."
    },
    "bear": {
     "publishers": [
@@ -4215,10 +4215,10 @@
      "Fidelity International",
      "PIMCO"
     ],
-    "argument": "PIMCO, with high conviction, sees the clearest stress in corporate and middle-market direct lending (extended maturities, PIK use, financial engineering) and expects much higher losses, preferring asset-based finance. AQR models it as levered floating-rate high yield, with fees offsetting any illiquidity premium. Fidelity International sits just below the median yet is overweight, seeing no immediate stress.",
-    "data_used": "Stress signals in direct lending (extended maturities, PIK use, financial engineering); levered floating-rate high-yield proxy net of fees (AQR)."
+    "argument": "AQR's 5.0, the low end, models private credit as modestly levered floating-rate high yield whose fees absorb any illiquidity premium. PIMCO, with high conviction, is underweight corporate direct lending, citing maturity extensions, PIK and financial engineering, and expects much higher losses, preferring asset-based finance. Fidelity International is overweight, but its net-of-fee direct-lending number sits just below the median.",
+    "data_used": "Floating-rate high-yield proxy with leverage and fees (AQR); maturity extensions, PIK usage and loss expectations (PIMCO)."
    },
-   "what_to_watch": "Direct-lending default and loss rates, PIK prevalence and maturity extensions: rising realized losses would support PIMCO's underweight; contained losses favor the higher-return side."
+   "what_to_watch": "Direct-lending non-accruals, PIK share and amendment-and-extension activity versus realized losses; net returns relative to public high yield after fees."
   }
  ],
  "diff_prior": {
@@ -4228,6 +4228,7 @@
   "assets": [],
   "new_editions": [
    "BlackRock Investment Institute",
+   "Lazard",
    "UBS GWM CIO"
   ],
   "publishers_added": [],
@@ -4622,13 +4623,13 @@
   {
    "publisher": "Lazard",
    "id": "A16",
-   "cycle_phase": "Not explicitly labeled; fragile growth amid structural shifts (mid-2026)",
-   "risk_stance": "unclear",
-   "summary": "Structural shifts outweigh Iran headlines: weaker dollar, steeper DM curves, improving non-US equity relative performance; US resilience doubtful despite AI, China fragile, Europe hit but defense-supported.",
+   "cycle_phase": "Fragile growth: doubtful US resilience beneath AI tailwinds, Eurozone recovery derailed by Iran war, vulnerable China, Japan normalizing policy",
+   "risk_stance": "neutral",
+   "summary": "Structural shifts outweigh Iran headlines: weaker USD, stronger relative non-US equity performance, steeper DM curves expected; rotation from US equities toward EM debt and real assets anticipated.",
    "risks": [
-    "Iran war / geopolitics",
     "US economic fragility",
-    "China structural vulnerabilities"
+    "Iran war and geopolitics",
+    "China vulnerabilities"
    ]
   },
   {
@@ -4807,7 +4808,7 @@
   }
  ],
  "prediction": {
-  "taken_at": "2026-12-02T07:07:28",
+  "taken_at": "2026-12-04T07:07:30",
   "topics": [
    {
     "id": "fed_next",
@@ -4819,37 +4820,37 @@
       "event_id": "KXFEDDECISION-26DEC",
       "url": "https://kalshi.com/markets/kxfeddecision",
       "close": "2026-12-09T18:59:00Z",
-      "volume": 34805243,
+      "volume": 38624530,
       "outcomes": [
        {
         "outcome": "Hike 25bps",
-        "prob": 0.935,
+        "prob": 0.945,
         "basis": "mid",
-        "volume": 6528412
+        "volume": 6986738
        },
        {
         "outcome": "Hike >25bps",
-        "prob": 0.055,
+        "prob": 0.045,
         "basis": "mid",
-        "volume": 11148919
+        "volume": 12381918
        },
        {
         "outcome": "Fed maintains rate",
         "prob": 0.015,
         "basis": "mid",
-        "volume": 14284173
+        "volume": 16261635
        },
        {
         "outcome": "Cut >25bps",
         "prob": 0.005,
         "basis": "mid",
-        "volume": 1045760
+        "volume": 1079367
        },
        {
         "outcome": "Cut 25bps",
         "prob": 0.005,
         "basis": "mid",
-        "volume": 1797980
+        "volume": 1914872
        }
       ]
      },
@@ -4859,37 +4860,37 @@
       "event_id": "fed-decision-in-december-20260729232808632",
       "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
       "close": "2026-12-10T04:59:00Z",
-      "volume": 86088526,
+      "volume": 97060955,
       "outcomes": [
        {
         "outcome": "25 bps increase",
-        "prob": 0.9465,
+        "prob": 0.9335,
         "basis": "mid",
-        "volume": 18630897
+        "volume": 19990586
        },
        {
         "outcome": "50+ bps increase",
-        "prob": 0.0395,
+        "prob": 0.0525,
         "basis": "mid",
-        "volume": 16507265
+        "volume": 18211326
        },
        {
         "outcome": "No change",
-        "prob": 0.0135,
+        "prob": 0.0145,
         "basis": "mid",
-        "volume": 21822070
-       },
-       {
-        "outcome": "50+ bps decrease",
-        "prob": 0.0015,
-        "basis": "mid",
-        "volume": 12157241
+        "volume": 24746980
        },
        {
         "outcome": "25 bps decrease",
         "prob": 0.0015,
         "basis": "mid",
-        "volume": 16971052
+        "volume": 20243082
+       },
+       {
+        "outcome": "50+ bps decrease",
+        "prob": 0.0005,
+        "basis": "last",
+        "volume": 13898223
        }
       ]
      }
@@ -4905,41 +4906,41 @@
       "event_id": "KXRATECUTCOUNT-26DEC31",
       "url": "https://kalshi.com/markets/kxratecutcount",
       "close": "2027-01-01T04:59:00Z",
-      "volume": 12014764,
+      "volume": 12066773,
       "outcomes": [
        {
         "outcome": "Exactly 0 cuts",
-        "prob": 0.9915,
+        "prob": 0.9925,
         "basis": "mid",
-        "volume": 3424197
+        "volume": 3435003
        },
        {
         "outcome": "Exactly 1 cut",
-        "prob": 0.0055,
+        "prob": 0.006,
         "basis": "mid",
-        "volume": 1487758
+        "volume": 1496639
        },
        {
         "outcome": "Exactly 2 cuts",
-        "prob": 0.0035,
+        "prob": 0.003,
         "basis": "mid",
-        "volume": 1086715
+        "volume": 1095197
        },
        {
         "outcome": "Exactly 15 cuts",
-        "prob": 0.0035,
+        "prob": 0.0025,
         "basis": "mid",
-        "volume": 392619
+        "volume": 396791
        },
        {
-        "outcome": "Exactly 6 cuts",
-        "prob": 0.002,
+        "outcome": "Exactly 8 cuts",
+        "prob": 0.0015,
         "basis": "mid",
-        "volume": 442860
+        "volume": 312217
        },
        {
         "outcome": "Exactly 4 cuts",
-        "prob": 0.0015,
+        "prob": 0.001,
         "basis": "mid",
         "volume": 607321
        }
@@ -4951,37 +4952,37 @@
       "event_id": "how-many-fed-rate-cuts-in-2026",
       "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
       "close": "2027-01-01T04:59:00Z",
-      "volume": 56684976,
+      "volume": 56808845,
       "outcomes": [
        {
         "outcome": "0 (0 bps)",
-        "prob": 0.991,
+        "prob": 0.994,
         "basis": "mid",
-        "volume": 9960591
+        "volume": 10037733
        },
        {
         "outcome": "1 (25 bps)",
-        "prob": 0.0015,
+        "prob": 0.0045,
         "basis": "mid",
-        "volume": 4022833
+        "volume": 4047081
        },
        {
         "outcome": "3 (75 bps)",
-        "prob": 0.0015,
-        "basis": "mid",
-        "volume": 3061630
+        "prob": 0.001,
+        "basis": "last",
+        "volume": 3082761
        },
        {
         "outcome": "2 (50 bps)",
         "prob": 0.0005,
         "basis": "last",
-        "volume": 3713282
+        "volume": 3714393
        },
        {
         "outcome": "4 (100 bps)",
         "prob": 0.0005,
         "basis": "last",
-        "volume": 2854763
+        "volume": 2854996
        },
        {
         "outcome": "5 (125 bps)",
@@ -5003,13 +5004,13 @@
       "event_id": "KXRECSSNBER-26",
       "url": "https://kalshi.com/markets/kxrecssnber",
       "close": "2027-01-31T13:25:00Z",
-      "volume": 4687754,
+      "volume": 4738060,
       "outcomes": [
        {
         "outcome": "Starts",
         "prob": 0.015,
         "basis": "mid",
-        "volume": 4687754
+        "volume": 4738060
        }
       ]
      },
@@ -5019,13 +5020,13 @@
       "event_id": "us-recession-by-end-of-2026",
       "url": "https://polymarket.com/event/us-recession-by-end-of-2026",
       "close": "2026-12-31T00:00:00Z",
-      "volume": 2582055,
+      "volume": 2598172,
       "outcomes": [
        {
         "outcome": "US recession by end of 2026?",
-        "prob": 0.0155,
+        "prob": 0.0175,
         "basis": "mid",
-        "volume": 2582055
+        "volume": 2598172
        }
       ]
      }
@@ -5041,19 +5042,19 @@
       "event_id": "bank-of-mexico-decision-in-december-2026",
       "url": "https://polymarket.com/event/bank-of-mexico-decision-in-december-2026",
       "close": "2026-12-17T23:59:00Z",
-      "volume": 34787,
+      "volume": 35835,
       "outcomes": [
        {
         "outcome": "No change",
-        "prob": 0.963,
+        "prob": 0.968,
         "basis": "mid",
-        "volume": 14164
+        "volume": 14242
        },
        {
         "outcome": "25 bps decrease",
-        "prob": 0.026,
+        "prob": 0.0255,
         "basis": "mid",
-        "volume": 14807
+        "volume": 15276
        },
        {
         "outcome": "50+ bps decrease",
@@ -5065,7 +5066,7 @@
         "outcome": "25 bps increase",
         "prob": 0.0015,
         "basis": "mid",
-        "volume": 2353
+        "volume": 2853
        },
        {
         "outcome": "50+ bps increase",
@@ -5099,15 +5100,15 @@
       "hold": 0.0148,
       "hike": 0.9754,
       "quality": "firm",
-      "volume": 34808271,
+      "volume": 38624633,
       "outcomes": [
        {
         "outcome": "Hike 25bps",
-        "prob": 0.935
+        "prob": 0.945
        },
        {
         "outcome": "Hike >25bps",
-        "prob": 0.055
+        "prob": 0.045
        },
        {
         "outcome": "Fed maintains rate",
@@ -5117,11 +5118,11 @@
       "url": "https://kalshi.com/markets/kxfeddecision"
      },
      "polymarket": {
-      "cut": 0.003,
-      "hold": 0.0135,
+      "cut": 0.002,
+      "hold": 0.0145,
       "hike": 0.9835,
-      "quality": "firm",
-      "volume": 86088526,
+      "quality": "thin",
+      "volume": 97060955,
       "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
      },
      "p_move_by_then": 0.9852
@@ -5131,123 +5132,123 @@
      "date": "2027-01-27",
      "month": "january",
      "kalshi": {
-      "cut": 0.039,
-      "hold": 0.3659,
-      "hike": 0.5951,
+      "cut": 0.0248,
+      "hold": 0.3416,
+      "hike": 0.6337,
       "quality": "firm",
-      "volume": 809884,
+      "volume": 921354,
       "outcomes": [
        {
         "outcome": "Hike 25bps",
-        "prob": 0.595
+        "prob": 0.615
        },
        {
         "outcome": "Fed maintains rate",
-        "prob": 0.375
+        "prob": 0.345
        },
        {
-        "outcome": "Cut 25bps",
+        "outcome": "Hike >25bps",
         "prob": 0.025
        }
       ],
       "url": "https://kalshi.com/markets/kxfeddecision"
      },
      "polymarket": {
-      "cut": 0.0232,
-      "hold": 0.3793,
-      "hike": 0.5975,
+      "cut": 0.0209,
+      "hold": 0.3541,
+      "hike": 0.6249,
       "quality": "firm",
-      "volume": 5842383,
+      "volume": 6513242,
       "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
      },
-     "p_move_by_then": 0.9946
+     "p_move_by_then": 0.9949
     },
     {
      "meeting": "Mar 2027",
      "date": "2027-03-17",
      "month": "march",
      "kalshi": {
-      "cut": 0.058,
-      "hold": 0.372,
-      "hike": 0.57,
+      "cut": 0.0619,
+      "hold": 0.3095,
+      "hike": 0.6286,
       "quality": "firm",
-      "volume": 148358,
+      "volume": 150519,
       "outcomes": [
        {
         "outcome": "Hike 25bps",
-        "prob": 0.575
+        "prob": 0.645
        },
        {
         "outcome": "Fed maintains rate",
-        "prob": 0.385
+        "prob": 0.325
        },
        {
         "outcome": "Cut 25bps",
-        "prob": 0.045
+        "prob": 0.055
        }
       ],
       "url": "https://kalshi.com/markets/kxfeddecision"
      },
      "polymarket": {
-      "cut": 0.0572,
-      "hold": 0.3897,
-      "hike": 0.553,
+      "cut": 0.0452,
+      "hold": 0.3365,
+      "hike": 0.6183,
       "quality": "firm",
-      "volume": 541800,
+      "volume": 663398,
       "url": "https://polymarket.com/event/fed-decision-in-march-2027"
      },
-     "p_move_by_then": 0.998
+     "p_move_by_then": 0.9984
     },
     {
      "meeting": "Apr 2027",
      "date": "2027-04-28",
      "month": "april",
      "kalshi": {
-      "cut": 0.1608,
-      "hold": 0.6382,
-      "hike": 0.201,
+      "cut": 0.14,
+      "hold": 0.625,
+      "hike": 0.235,
       "quality": "firm",
-      "volume": 362601,
+      "volume": 365571,
       "outcomes": [
        {
         "outcome": "Fed maintains rate",
-        "prob": 0.635
+        "prob": 0.625
        },
        {
         "outcome": "Hike 25bps",
-        "prob": 0.175
+        "prob": 0.21
        },
        {
         "outcome": "Cut 25bps",
-        "prob": 0.145
+        "prob": 0.125
        }
       ],
       "url": "https://kalshi.com/markets/kxfeddecision"
      },
      "polymarket": {
-      "cut": 0.1545,
-      "hold": 0.6523,
-      "hike": 0.1932,
+      "cut": 0.1254,
+      "hold": 0.6492,
+      "hike": 0.2255,
       "quality": "firm",
-      "volume": 162035,
+      "volume": 167740,
       "url": "https://polymarket.com/event/fed-decision-in-april-2027"
      },
-     "p_move_by_then": 0.9987
+     "p_move_by_then": 0.999
     },
     {
      "meeting": "Jun 2027",
      "date": "2027-06-09",
      "month": "june",
      "kalshi": {
-      "cut": 0.1,
-      "hold": 0.65,
-      "hike": 0.25,
+      "cut": 0.0867,
+      "hold": 0.6582,
+      "hike": 0.2551,
       "quality": "firm",
-      "volume": 54176,
+      "volume": 54473,
       "outcomes": [
        {
         "outcome": "Fed maintains rate",
-        "prob": 0.65
+        "prob": 0.645
        },
        {
         "outcome": "Hike 25bps",
@@ -5255,23 +5256,23 @@
        },
        {
         "outcome": "Cut 25bps",
-        "prob": 0.085
+        "prob": 0.07
        }
       ],
       "url": "https://kalshi.com/markets/kxfeddecision"
      },
-     "p_move_by_then": 0.9992
+     "p_move_by_then": 0.9994
     },
     {
      "meeting": "Jul 2027",
      "date": "2027-07-28",
      "month": "july",
      "kalshi": {
-      "cut": 0.0796,
-      "hold": 0.9005,
-      "hike": 0.0199,
+      "cut": 0.0788,
+      "hold": 0.8916,
+      "hike": 0.0296,
       "quality": "firm",
-      "volume": 214867,
+      "volume": 215209,
       "outcomes": [
        {
         "outcome": "Fed maintains rate",
@@ -5282,13 +5283,13 @@
         "prob": 0.06
        },
        {
-        "outcome": "Cut >25bps",
-        "prob": 0.02
+        "outcome": "Hike 25bps",
+        "prob": 0.025
        }
       ],
       "url": "https://kalshi.com/markets/kxfeddecision"
      },
-     "p_move_by_then": 0.9992
+     "p_move_by_then": 0.9994
     },
     {
      "meeting": "Sep 2027",
@@ -5316,35 +5317,35 @@
       ],
       "url": "https://kalshi.com/markets/kxfeddecision"
      },
-     "p_move_by_then": 0.9993
+     "p_move_by_then": 0.9995
     },
     {
      "meeting": "Oct 2027",
      "date": "2027-10-27",
      "month": "october",
      "kalshi": {
-      "cut": 0.0891,
-      "hold": 0.8762,
-      "hike": 0.0347,
+      "cut": 0.0825,
+      "hold": 0.8883,
+      "hike": 0.0291,
       "quality": "firm",
-      "volume": 237700,
+      "volume": 238757,
       "outcomes": [
        {
         "outcome": "Fed maintains rate",
-        "prob": 0.885
+        "prob": 0.915
        },
        {
         "outcome": "Cut 25bps",
-        "prob": 0.085
+        "prob": 0.08
        },
        {
         "outcome": "Hike 25bps",
-        "prob": 0.025
+        "prob": 0.02
        }
       ],
       "url": "https://kalshi.com/markets/kxfeddecision"
      },
-     "p_move_by_then": 0.9994
+     "p_move_by_then": 0.9996
     }
    ],
    "next": {
@@ -5356,15 +5357,15 @@
      "hold": 0.0148,
      "hike": 0.9754,
      "quality": "firm",
-     "volume": 34808271,
+     "volume": 38624633,
      "outcomes": [
       {
        "outcome": "Hike 25bps",
-       "prob": 0.935
+       "prob": 0.945
       },
       {
        "outcome": "Hike >25bps",
-       "prob": 0.055
+       "prob": 0.045
       },
       {
        "outcome": "Fed maintains rate",
@@ -5374,11 +5375,11 @@
      "url": "https://kalshi.com/markets/kxfeddecision"
     },
     "polymarket": {
-     "cut": 0.003,
-     "hold": 0.0135,
+     "cut": 0.002,
+     "hold": 0.0145,
      "hike": 0.9835,
-     "quality": "firm",
-     "volume": 86088526,
+     "quality": "thin",
+     "volume": 97060955,
      "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
     },
     "p_move_by_then": 0.9852
