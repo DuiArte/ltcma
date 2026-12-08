@@ -16,7 +16,7 @@
        20 regime tracker, 19 stock analysis, 28 EMBER paper-track,
        35 out-of-sample replay of the public backtests.
     3. Site rebuild: 17 site, 23 strategies, 27 research notes, 25 stock picks,
-       21 signals redirect, 18 portfolio, 26 real-numbers, 22 AI copies,
+       21 signals redirect, 18 portfolio, 22 AI copies,
        24 backtests redirect, 31 research library, site rules R1-R9.  (17 and
        23 are load-bearing: failure aborts.)
     4. Mirror docs/ + data/ backup -> Documents\CarlosDuarteWebsite.
@@ -373,7 +373,8 @@ try {
     # symptom that names the wrong cause. Any page with an as-of gate needs its
     # generator load-bearing, so the log names the real failure on day 1.
     Run-Step '18_portfolio.py'       -LoadBearing | Out-Null
-    Run-Step '26_real_numbers_refresh.py' | Out-Null
+    # 26_real_numbers_refresh.py retired 2026-12-08: the private pages it wrote showed an old
+    # book. The private view is built from the walk, outside this repo.
     Run-Step '22_ai_copies.py'       | Out-Null
     Run-Step '24_backtests.py'       | Out-Null
     # Research Library (2026-11-10, the header's Research corner): indexes every research item the steps above
