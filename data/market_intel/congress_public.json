@@ -1,16 +1,16 @@
 {
- "as_of": "2026-12-04",
- "built": "2026-12-07T08:01:15",
+ "as_of": "2026-12-07",
+ "built": "2026-12-08T08:00:57",
  "coverage": {
   "house": {
    "source": "House Clerk PTR filings (official)",
-   "since": "2026-05-21",
-   "filings_parsed": 241,
+   "since": "2026-05-22",
+   "filings_parsed": 242,
    "needs_ocr": 2,
    "ocr_filled_from_mirror": 2871,
    "parse_fail": 0,
    "parse_rate_text_pdfs": 1.0,
-   "rows": 4943,
+   "rows": 4944,
    "comp_rows": 0,
    "date_anomalies": 3,
    "unmatched_districts": []
@@ -18,9 +18,9 @@
   "senate": {
    "status": "mirror",
    "source": "open dataset austin-starks/congressional-stock-trades (built from official Senate eFD filings; validated 99.6% vs our own House parse, 2026-10-23)",
-   "generatedAt": "2026-12-06T20:00:31.873Z",
-   "processedAt": "2026-12-05T03:41:24.404Z",
-   "rows": 1701
+   "generatedAt": "2026-12-08T12:45:28.872Z",
+   "processedAt": "2026-12-08T12:41:41.057Z",
+   "rows": 1704
   },
   "coverage": "full",
   "missing": []
@@ -234,13 +234,13 @@
    "member": "Tommy Tuberville",
    "party": "R",
    "state_dst": "AL-Sen",
-   "trades": 188,
+   "trades": 191,
    "buy_mid": 1193500,
-   "sell_mid": 4547500,
-   "net_mid": -3354000,
-   "median_lag": 817.0,
+   "sell_mid": 4663000,
+   "net_mid": -3469500,
+   "median_lag": 817,
    "late": 177,
-   "last_filed": "2026-08-05"
+   "last_filed": "2026-12-07"
   },
   {
    "member": "Josh Gottheimer",
@@ -387,6 +387,18 @@
    "last_filed": "2026-12-04"
   },
   {
+   "member": "Mike Kelly",
+   "party": "R",
+   "state_dst": "PA16",
+   "trades": 18,
+   "buy_mid": 440000,
+   "sell_mid": 338000,
+   "net_mid": 102000,
+   "median_lag": 26.0,
+   "late": 1,
+   "last_filed": "2026-12-04"
+  },
+  {
    "member": "David J. Taylor",
    "party": "R",
    "state_dst": "OH02",
@@ -409,18 +421,6 @@
    "median_lag": 20.0,
    "late": 0,
    "last_filed": "2026-11-02"
-  },
-  {
-   "member": "Mike Kelly",
-   "party": "R",
-   "state_dst": "PA16",
-   "trades": 16,
-   "buy_mid": 365000,
-   "sell_mid": 330000,
-   "net_mid": 35000,
-   "median_lag": 26.0,
-   "late": 1,
-   "last_filed": "2026-11-04"
   },
   {
    "member": "Thomas H. Kean, Jr.",
@@ -512,16 +512,16 @@
    {
     "sector": "Communication Services",
     "buy": 80000,
-    "sell": 765500,
+    "sell": 790000,
     "n": 38,
-    "net": -685500
+    "net": -710000
    },
    {
     "sector": "Financial Services",
     "buy": 72000,
-    "sell": 664500,
-    "n": 37,
-    "net": -592500
+    "sell": 697000,
+    "n": 38,
+    "net": -625000
    },
    {
     "sector": "Industrials",
@@ -533,9 +533,9 @@
    {
     "sector": "Technology",
     "buy": 403500,
-    "sell": 686500,
-    "n": 95,
-    "net": -283000
+    "sell": 769500,
+    "n": 97,
+    "net": -366000
    },
    {
     "sector": "Consumer Defensive",
@@ -568,9 +568,9 @@
    {
     "sector": "Consumer Cyclical",
     "buy": 96000,
-    "sell": 144500,
-    "n": 27,
-    "net": -48500
+    "sell": 152500,
+    "n": 28,
+    "net": -56500
    },
    {
     "sector": "Utilities",
@@ -598,30 +598,30 @@
    {
     "sector": "Technology",
     "buy": 3057500,
-    "sell": 5385000,
-    "n": 371,
-    "net": -2327500
+    "sell": 5468000,
+    "n": 373,
+    "net": -2410500
    },
    {
     "sector": "Consumer Cyclical",
     "buy": 1000500,
-    "sell": 3244000,
-    "n": 235,
-    "net": -2243500
+    "sell": 3252000,
+    "n": 236,
+    "net": -2251500
    },
    {
     "sector": "Financial Services",
     "buy": 377500,
-    "sell": 2291500,
-    "n": 126,
-    "net": -1914000
+    "sell": 2324000,
+    "n": 127,
+    "net": -1946500
    },
    {
     "sector": "Communication Services",
     "buy": 434000,
-    "sell": 2290500,
-    "n": 117,
-    "net": -1856500
+    "sell": 2323000,
+    "n": 118,
+    "net": -1889000
    },
    {
     "sector": "Energy",
@@ -1596,6 +1596,93 @@
  ],
  "rows": [
   {
+   "member": "Tommy Tuberville",
+   "party": "R",
+   "state_dst": "AL-Sen",
+   "ticker": "AAPL",
+   "asset": "AAPL - Apple Inc. - Common Stock",
+   "asset_type": "ST",
+   "direction": "S-partial",
+   "owner": "self",
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-07",
+   "lag_days": 7,
+   "sector": "Technology",
+   "jur": null,
+   "source": "https://efdsearch.senate.gov/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "Senate",
+   "via": "mirror",
+   "amount": "$50K-100K"
+  },
+  {
+   "member": "Tommy Tuberville",
+   "party": "R",
+   "state_dst": "AL-Sen",
+   "ticker": "GOOGL",
+   "asset": "GOOGL - Alphabet Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "direction": "S-partial",
+   "owner": "self",
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-07",
+   "lag_days": 7,
+   "sector": "Communication Services",
+   "jur": null,
+   "source": "https://efdsearch.senate.gov/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "Senate",
+   "via": "mirror",
+   "amount": "$15K-50K"
+  },
+  {
+   "member": "Tommy Tuberville",
+   "party": "R",
+   "state_dst": "AL-Sen",
+   "ticker": "ORCL",
+   "asset": "ORCL - Oracle Corporation Common Stock",
+   "asset_type": "ST",
+   "direction": "S-partial",
+   "owner": "JT",
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-07",
+   "lag_days": 7,
+   "sector": "Technology",
+   "jur": "JUR-2",
+   "source": "https://efdsearch.senate.gov/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "Senate",
+   "via": "mirror",
+   "amount": "$1K-15K"
+  },
+  {
+   "member": "W. Gregory Steube",
+   "party": "R",
+   "state_dst": "FL17",
+   "ticker": "PNFP",
+   "asset": "Pinnacle Financial Partners, Inc. - Common Stock (PNFP)",
+   "asset_type": "ST",
+   "direction": "S",
+   "owner": "SP",
+   "tx_date": "2026-10-29",
+   "filed_date": "2026-12-04",
+   "lag_days": 36,
+   "sector": "Financial Services",
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$15K-50K"
+  },
+  {
    "member": "Tim Sheehy",
    "party": "R",
    "state_dst": "MT-Sen",
@@ -1637,6 +1724,48 @@
    "spouse_over": false,
    "chamber": "Senate",
    "via": "mirror",
+   "amount": "$1K-15K"
+  },
+  {
+   "member": "Mike Kelly",
+   "party": "R",
+   "state_dst": "PA16",
+   "ticker": null,
+   "asset": "Massachusetts St Ser Go 5% due 12/1/33",
+   "asset_type": "GS",
+   "direction": "P",
+   "owner": "SP",
+   "tx_date": "2026-11-18",
+   "filed_date": "2026-12-04",
+   "lag_days": 16,
+   "sector": null,
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$50K-100K"
+  },
+  {
+   "member": "Mike Kelly",
+   "party": "R",
+   "state_dst": "PA16",
+   "ticker": "MCD",
+   "asset": "McDonald's Corporation Common Stock (MCD)",
+   "asset_type": "ST",
+   "direction": "S",
+   "owner": "SP",
+   "tx_date": "2026-11-12",
+   "filed_date": "2026-12-04",
+   "lag_days": 22,
+   "sector": "Consumer Cyclical",
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
    "amount": "$1K-15K"
   },
   {
