@@ -1,16 +1,16 @@
 {
  "as_of": "2026-12-07",
- "built": "2026-12-08T08:00:57",
+ "built": "2026-12-09T08:01:06",
  "coverage": {
   "house": {
    "source": "House Clerk PTR filings (official)",
-   "since": "2026-05-22",
+   "since": "2026-05-23",
    "filings_parsed": 242,
    "needs_ocr": 2,
    "ocr_filled_from_mirror": 2871,
    "parse_fail": 0,
    "parse_rate_text_pdfs": 1.0,
-   "rows": 4944,
+   "rows": 4941,
    "comp_rows": 0,
    "date_anomalies": 3,
    "unmatched_districts": []
@@ -18,9 +18,9 @@
   "senate": {
    "status": "mirror",
    "source": "open dataset austin-starks/congressional-stock-trades (built from official Senate eFD filings; validated 99.6% vs our own House parse, 2026-10-23)",
-   "generatedAt": "2026-12-08T12:45:28.872Z",
+   "generatedAt": "2026-12-09T09:03:47.935Z",
    "processedAt": "2026-12-08T12:41:41.057Z",
-   "rows": 1704
+   "rows": 1703
   },
   "coverage": "full",
   "missing": []
@@ -423,18 +423,6 @@
    "last_filed": "2026-11-02"
   },
   {
-   "member": "Thomas H. Kean, Jr.",
-   "party": "R",
-   "state_dst": "NJ07",
-   "trades": 52,
-   "buy_mid": 310500,
-   "sell_mid": 337500,
-   "net_mid": -27000,
-   "median_lag": 31.0,
-   "late": 0,
-   "last_filed": "2026-11-19"
-  },
-  {
    "member": "Julie Johnson",
    "party": "D",
    "state_dst": "TX32",
@@ -445,6 +433,18 @@
    "median_lag": 311.0,
    "late": 77,
    "last_filed": "2026-11-10"
+  },
+  {
+   "member": "Thomas H. Kean, Jr.",
+   "party": "R",
+   "state_dst": "NJ07",
+   "trades": 47,
+   "buy_mid": 302500,
+   "sell_mid": 305500,
+   "net_mid": -3000,
+   "median_lag": 30,
+   "late": 0,
+   "last_filed": "2026-11-19"
   },
   {
    "member": "Jonathan L. Jackson",
@@ -511,79 +511,79 @@
   "28d": [
    {
     "sector": "Communication Services",
-    "buy": 80000,
-    "sell": 790000,
-    "n": 38,
-    "net": -710000
+    "buy": 56000,
+    "sell": 725500,
+    "n": 30,
+    "net": -669500
    },
    {
     "sector": "Financial Services",
-    "buy": 72000,
-    "sell": 697000,
-    "n": 38,
-    "net": -625000
+    "buy": 88500,
+    "sell": 681000,
+    "n": 35,
+    "net": -592500
    },
    {
     "sector": "Industrials",
-    "buy": 128500,
+    "buy": 120500,
     "sell": 518000,
-    "n": 34,
-    "net": -389500
+    "n": 33,
+    "net": -397500
    },
    {
     "sector": "Technology",
-    "buy": 403500,
-    "sell": 769500,
-    "n": 97,
-    "net": -366000
+    "buy": 232000,
+    "sell": 622000,
+    "n": 80,
+    "net": -390000
+   },
+   {
+    "sector": "Healthcare",
+    "buy": 48000,
+    "sell": 313000,
+    "n": 39,
+    "net": -265000
    },
    {
     "sector": "Consumer Defensive",
     "buy": 161000,
-    "sell": 371000,
-    "n": 42,
-    "net": -210000
-   },
-   {
-    "sector": "Healthcare",
-    "buy": 144500,
-    "sell": 353000,
-    "n": 53,
-    "net": -208500
-   },
-   {
-    "sector": "Real Estate",
-    "buy": 145500,
-    "sell": 32000,
-    "n": 13,
-    "net": 113500
+    "sell": 355000,
+    "n": 40,
+    "net": -194000
    },
    {
     "sector": "Energy",
     "buy": 8000,
-    "sell": 89000,
-    "n": 6,
-    "net": -81000
+    "sell": 129500,
+    "n": 8,
+    "net": -121500
+   },
+   {
+    "sector": "Real Estate",
+    "buy": 137500,
+    "sell": 24000,
+    "n": 11,
+    "net": 113500
    },
    {
     "sector": "Consumer Cyclical",
-    "buy": 96000,
-    "sell": 152500,
-    "n": 28,
+    "buy": 80000,
+    "sell": 136500,
+    "n": 24,
     "net": -56500
    },
    {
     "sector": "Utilities",
-    "buy": 32000,
-    "sell": 48500,
-    "n": 7,
-    "net": -16500
+    "buy": 8000,
+    "sell": 40500,
+    "n": 3,
+    "net": -32500
    },
    {
     "sector": "Basic Materials",
-    "buy": 48500,
-    "sell": 48000,
-    "n": 9,
+    "buy": 40500,
+    "sell": 40000,
+    "n": 7,
     "net": 500
    }
   ],
@@ -611,24 +611,24 @@
    },
    {
     "sector": "Financial Services",
-    "buy": 377500,
+    "buy": 410000,
     "sell": 2324000,
-    "n": 127,
-    "net": -1946500
+    "n": 128,
+    "net": -1914000
    },
    {
     "sector": "Communication Services",
     "buy": 434000,
-    "sell": 2323000,
-    "n": 118,
-    "net": -1889000
+    "sell": 2331000,
+    "n": 119,
+    "net": -1897000
    },
    {
     "sector": "Energy",
     "buy": 121000,
-    "sell": 1613500,
-    "n": 37,
-    "net": -1492500
+    "sell": 1654000,
+    "n": 39,
+    "net": -1533000
    },
    {
     "sector": "Healthcare",
@@ -1660,6 +1660,90 @@
    "chamber": "Senate",
    "via": "mirror",
    "amount": "$1K-15K"
+  },
+  {
+   "member": "Daniel S. Goldman",
+   "party": "D",
+   "state_dst": "NY10",
+   "ticker": "TBLA",
+   "asset": "Taboola.com Ltd. - Ordinary Shares (TBLA)",
+   "asset_type": "ST",
+   "direction": "S",
+   "owner": "self",
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-12-07",
+   "lag_days": 21,
+   "sector": "Communication Services",
+   "jur": "JUR-3",
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$1K-15K"
+  },
+  {
+   "member": "Carol D. Miller",
+   "party": "R",
+   "state_dst": "WV01",
+   "ticker": "CVX",
+   "asset": "Chevron Corporation Common Stock (CVX)",
+   "asset_type": "ST",
+   "direction": "S-partial",
+   "owner": "SP",
+   "tx_date": "2026-11-02",
+   "filed_date": "2026-12-07",
+   "lag_days": 35,
+   "sector": "Energy",
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$15K-50K"
+  },
+  {
+   "member": "Carol D. Miller",
+   "party": "R",
+   "state_dst": "WV01",
+   "ticker": "EOG",
+   "asset": "EOG Resources, Inc. Common Stock (EOG)",
+   "asset_type": "ST",
+   "direction": "S-partial",
+   "owner": "SP",
+   "tx_date": "2026-11-02",
+   "filed_date": "2026-12-07",
+   "lag_days": 35,
+   "sector": "Energy",
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$1K-15K"
+  },
+  {
+   "member": "Carol D. Miller",
+   "party": "R",
+   "state_dst": "WV01",
+   "ticker": "SPGI",
+   "asset": "S&P Global Inc. Common Stock (SPGI)",
+   "asset_type": "ST",
+   "direction": "P",
+   "owner": "SP",
+   "tx_date": "2026-11-02",
+   "filed_date": "2026-12-07",
+   "lag_days": 35,
+   "sector": "Financial Services",
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$15K-50K"
   },
   {
    "member": "W. Gregory Steube",
@@ -47777,48 +47861,6 @@
    "spouse_over": false,
    "chamber": "House",
    "amount": "$100K-250K"
-  },
-  {
-   "member": "Mike Kelly",
-   "party": "R",
-   "state_dst": "PA16",
-   "ticker": null,
-   "asset": "Mississippi St Ref Go P/R 10/1/27 5% due 10/1/31",
-   "asset_type": "GS",
-   "direction": "S",
-   "owner": "SP",
-   "tx_date": "2026-08-17",
-   "filed_date": "2026-09-08",
-   "lag_days": 22,
-   "sector": null,
-   "jur": null,
-   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035403.pdf",
-   "comp": false,
-   "status": "New",
-   "spouse_over": false,
-   "chamber": "House",
-   "amount": "$50K-100K"
-  },
-  {
-   "member": "Mike Kelly",
-   "party": "R",
-   "state_dst": "PA16",
-   "ticker": null,
-   "asset": "New Jersey St 19 GO Emer Go 5% due 6/1/28",
-   "asset_type": "GS",
-   "direction": "S",
-   "owner": "SP",
-   "tx_date": "2026-08-28",
-   "filed_date": "2026-09-08",
-   "lag_days": 11,
-   "sector": null,
-   "jur": null,
-   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035403.pdf",
-   "comp": false,
-   "status": "New",
-   "spouse_over": false,
-   "chamber": "House",
-   "amount": "$50K-100K"
   }
  ]
 }
