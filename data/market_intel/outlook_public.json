@@ -1,6 +1,6 @@
 {
  "schema": "outlook_public/1",
- "as_of": "2026-12-09T22:08:35Z",
+ "as_of": "2026-12-10T22:09:26Z",
  "months": [
   "2026-12",
   "2027-01",
@@ -51,46 +51,6 @@
   {
    "category": "fed",
    "topic": "Fed cuts/hikes count & rate level",
-   "row": "How many Fed rate cuts",
-   "venue": "polymarket",
-   "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
-   "cells": [
-    {
-     "month": "2026-12",
-     "question": "Will no Fed rate cuts happen in 2026?",
-     "outcome": "0 (0 bps)",
-     "span": "in 2026",
-     "prob": 99,
-     "prob_text": "99%",
-     "chg_7d": 1,
-     "thin": false,
-     "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026"
-    }
-   ]
-  },
-  {
-   "category": "fed",
-   "topic": "Fed cuts/hikes count & rate level",
-   "row": "What will the Fed rate be",
-   "venue": "polymarket",
-   "url": "https://polymarket.com/event/what-will-the-fed-rate-be-at-the-end-of-2026",
-   "cells": [
-    {
-     "month": "2026-12",
-     "question": "Will the upper bound of the target federal funds rate be 4.25% at the end of 2026?",
-     "outcome": "4.25%",
-     "span": null,
-     "prob": 99,
-     "prob_text": ">99%",
-     "chg_7d": 4,
-     "thin": false,
-     "url": "https://polymarket.com/event/what-will-the-fed-rate-be-at-the-end-of-2026"
-    }
-   ]
-  },
-  {
-   "category": "fed",
-   "topic": "Fed cuts/hikes count & rate level",
    "row": "Number of rate cuts",
    "venue": "kalshi",
    "url": "https://kalshi.com/markets/kxratecutcount",
@@ -102,7 +62,7 @@
      "span": "in 2026",
      "prob": 99,
      "prob_text": ">99%",
-     "chg_7d": 0,
+     "chg_7d": 1,
      "thin": false,
      "url": "https://kalshi.com/markets/kxratecutcount"
     }
@@ -110,41 +70,81 @@
   },
   {
    "category": "fed",
-   "topic": "Fed chair / governors",
-   "row": "Jerome Powell out of Fed Board",
+   "topic": "Fed cuts/hikes count & rate level",
+   "row": "How many Fed rate cuts",
    "venue": "polymarket",
-   "url": "https://polymarket.com/event/jerome-powell-out-from-fed-board-by",
+   "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Jerome Powell out from Fed Board by December 31?",
-     "outcome": null,
-     "span": null,
-     "prob": 1,
-     "prob_text": "1%",
-     "chg_7d": -2,
+     "question": "Will no Fed rate cuts happen in 2026?",
+     "outcome": "0 (0 bps)",
+     "span": "in 2026",
+     "prob": 99,
+     "prob_text": ">99%",
+     "chg_7d": 0,
      "thin": false,
-     "url": "https://polymarket.com/event/jerome-powell-out-from-fed-board-by"
+     "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026"
+    }
+   ]
+  },
+  {
+   "category": "fed",
+   "topic": "Fed cuts/hikes count & rate level",
+   "row": "Emergency rate cuts",
+   "venue": "kalshi",
+   "url": "https://kalshi.com/markets/kxemercuts",
+   "cells": [
+    {
+     "month": "2026-12",
+     "question": "Number of emergency rate cuts in 2026? (In 2026): 0 cuts",
+     "outcome": "0 cuts",
+     "span": "in 2026",
+     "prob": 99,
+     "prob_text": ">99%",
+     "chg_7d": 0,
+     "thin": false,
+     "url": "https://kalshi.com/markets/kxemercuts"
     }
    ]
   },
   {
    "category": "fed",
    "topic": "Fed chair / governors",
-   "row": "Will Trump publicly criticize Kevin Warsh?",
-   "venue": "kalshi",
-   "url": "https://kalshi.com/markets/kxdjtattackwarsh",
+   "row": "Warsh out as Fed Chair",
+   "venue": "polymarket",
+   "url": "https://polymarket.com/event/warsh-out-as-fed-chair-by-20260723173321450",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Will Trump publicly criticize Kevin Warsh? (2027): Before Jan 1, 2027",
+     "question": "Will Warsh be out as Fed Chair by December 31, 2026?",
      "outcome": null,
      "span": null,
-     "prob": 13,
-     "prob_text": "13%",
-     "chg_7d": -4,
+     "prob": 1,
+     "prob_text": "1%",
+     "chg_7d": -1,
      "thin": false,
-     "url": "https://kalshi.com/markets/kxdjtattackwarsh"
+     "url": "https://polymarket.com/event/warsh-out-as-fed-chair-by-20260723173321450"
+    }
+   ]
+  },
+  {
+   "category": "fed",
+   "topic": "Other fed",
+   "row": "Fed decisions to",
+   "venue": "polymarket",
+   "url": "https://polymarket.com/event/fed-decisions-dec-mar",
+   "cells": [
+    {
+     "month": "2027-03",
+     "question": "Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?",
+     "outcome": "Hike-Hike-Pause",
+     "span": "Dec–Jan–Mar",
+     "prob": 35,
+     "prob_text": "35%",
+     "chg_7d": 8,
+     "thin": false,
+     "url": "https://polymarket.com/event/fed-decisions-dec-mar"
     }
    ]
   },
@@ -160,9 +160,9 @@
      "question": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?",
      "outcome": "Pause-Hike-Hike",
      "span": "Oct–Dec–Jan",
-     "prob": 68,
-     "prob_text": "68%",
-     "chg_7d": 9,
+     "prob": 65,
+     "prob_text": "65%",
+     "chg_7d": 6,
      "thin": false,
      "url": "https://polymarket.com/event/fed-decisions-oct-jan"
     }
@@ -171,84 +171,20 @@
   {
    "category": "macro_data",
    "topic": "US CPI prints (MoM / YoY / core)",
-   "row": "How high will inflation get",
-   "venue": "polymarket",
-   "url": "https://polymarket.com/event/how-high-will-inflation-get-in-2026",
-   "cells": [
-    {
-     "month": "2026-12",
-     "question": "Will inflation reach more than 4.5% in 2026?",
-     "outcome": "Above 4.5%",
-     "span": "in 2026",
-     "prob": 2,
-     "prob_text": "2%",
-     "chg_7d": -2,
-     "thin": false,
-     "url": "https://polymarket.com/event/how-high-will-inflation-get-in-2026"
-    }
-   ]
-  },
-  {
-   "category": "macro_data",
-   "topic": "US CPI prints (MoM / YoY / core)",
-   "row": "CPI",
+   "row": "Inflation",
    "venue": "kalshi",
-   "url": "https://kalshi.com/markets/kxcpi",
+   "url": "https://kalshi.com/markets/kxcpiyoy",
    "cells": [
     {
      "month": "2027-01",
-     "question": "CPI in December (In Dec 2026): Above 0.0%",
-     "outcome": "Above 0.0%",
-     "span": "Dec CPI",
-     "prob": 36,
-     "prob_text": "36%",
-     "chg_7d": -33,
-     "thin": false,
-     "url": "https://kalshi.com/markets/kxcpi"
-    },
-    {
-     "month": "2027-02",
-     "question": "CPI in January (In Jan 2027): Above 0.2%",
-     "outcome": "Above 0.2%",
-     "span": "Jan CPI",
-     "prob": 48,
-     "prob_text": "48%",
+     "question": "CPI YoY in December (In Dec 2026): Above 3.4%",
+     "outcome": "Above 3.4%",
+     "span": "Dec Inflation",
+     "prob": 43,
+     "prob_text": "43%",
      "chg_7d": null,
      "thin": false,
-     "url": "https://kalshi.com/markets/kxcpi"
-    },
-    {
-     "month": "2027-03",
-     "question": "CPI in February (In Feb 2027): Above 0.2%",
-     "outcome": "Above 0.2%",
-     "span": "Feb CPI",
-     "prob": 53,
-     "prob_text": "53%",
-     "chg_7d": null,
-     "thin": false,
-     "url": "https://kalshi.com/markets/kxcpi"
-    },
-    {
-     "month": "2027-04",
-     "question": "CPI in March (In Mar 2027): Above 0.2%",
-     "outcome": "Above 0.2%",
-     "span": "Mar CPI",
-     "prob": 62,
-     "prob_text": "62%",
-     "chg_7d": null,
-     "thin": false,
-     "url": "https://kalshi.com/markets/kxcpi"
-    },
-    {
-     "month": "2027-05",
-     "question": "CPI in April (In Apr 2027): Above 0.1%",
-     "outcome": "Above 0.1%",
-     "span": "Apr CPI",
-     "prob": 55,
-     "prob_text": "55%",
-     "chg_7d": null,
-     "thin": false,
-     "url": "https://kalshi.com/markets/kxcpi"
+     "url": "https://kalshi.com/markets/kxcpiyoy"
     }
    ]
   },
@@ -264,10 +200,10 @@
      "question": "Will JOLTS Job Openings be below 7.4M in November?",
      "outcome": "<7.4M",
      "span": "Nov data",
-     "prob": 24,
-     "prob_text": "24%",
-     "chg_7d": null,
-     "thin": true,
+     "prob": 23,
+     "prob_text": "23%",
+     "chg_7d": -6,
+     "thin": false,
      "url": "https://polymarket.com/event/jolts-job-openings-november-2026"
     }
    ]
@@ -275,20 +211,20 @@
   {
    "category": "macro_data",
    "topic": "US payrolls / unemployment",
-   "row": "Jobs numbers",
+   "row": "Unemployment",
    "venue": "kalshi",
-   "url": "https://kalshi.com/markets/kxpayrolls",
+   "url": "https://kalshi.com/markets/kxu3",
    "cells": [
     {
      "month": "2027-01",
-     "question": "Jobs numbers in Dec 2026? (In Dec 2026): Above 100,000",
-     "outcome": "Above 100,000",
-     "span": "Dec Jobs numbers",
-     "prob": 40,
-     "prob_text": "40%",
-     "chg_7d": -9,
+     "question": "Unemployment rate in Dec 2026 (In Dec 2026): Above 3.8%",
+     "outcome": "Above 3.8%",
+     "span": "Dec Unemployment",
+     "prob": 95,
+     "prob_text": "95%",
+     "chg_7d": null,
      "thin": false,
-     "url": "https://kalshi.com/markets/kxpayrolls"
+     "url": "https://kalshi.com/markets/kxu3"
     }
    ]
   },
@@ -304,9 +240,9 @@
      "question": "Will US GDP growth in Q4 2026 be less than 1.5%?",
      "outcome": "<1.5%",
      "span": "Q4 2026",
-     "prob": 27,
-     "prob_text": "27%",
-     "chg_7d": 17,
+     "prob": 28,
+     "prob_text": "28%",
+     "chg_7d": 20,
      "thin": false,
      "url": "https://polymarket.com/event/us-gdp-growth-in-q4-2026"
     }
@@ -333,6 +269,26 @@
    ]
   },
   {
+   "category": "macro_data",
+   "topic": "US Treasury yields",
+   "row": "How low will 10-year Treasury yield get",
+   "venue": "polymarket",
+   "url": "https://polymarket.com/event/how-low-will-10-year-treasury-yield-get-before-2027",
+   "cells": [
+    {
+     "month": "2026-12",
+     "question": "Will the 10-year Treasury yield dip below 4.8% before 2027?",
+     "outcome": "Below 4.8%",
+     "span": null,
+     "prob": 29,
+     "prob_text": "29%",
+     "chg_7d": 9,
+     "thin": false,
+     "url": "https://polymarket.com/event/how-low-will-10-year-treasury-yield-get-before-2027"
+    }
+   ]
+  },
+  {
    "category": "geopolitics",
    "topic": "Foreign elections / leaders",
    "row": "Next French Presidential Election",
@@ -341,12 +297,12 @@
    "cells": [
     {
      "month": "2027-04",
-     "question": "Will David Lisnard win the 2027 French presidential election?",
-     "outcome": "David Lisnard",
+     "question": "Will Marine Le Pen win the 2027 French presidential election?",
+     "outcome": "Marine Le Pen",
      "span": null,
-     "prob": 39,
-     "prob_text": "39%",
-     "chg_7d": 12,
+     "prob": 38,
+     "prob_text": "38%",
+     "chg_7d": -10,
      "thin": false,
      "url": "https://polymarket.com/event/next-french-presidential-election"
     }
@@ -361,12 +317,12 @@
    "cells": [
     {
      "month": "2027-05",
-     "question": "Next French presidential election winner? (In 2027): David Lisnard",
-     "outcome": "David Lisnard",
+     "question": "Next French presidential election winner? (In 2027): Marine Le Pen",
+     "outcome": "Marine Le Pen",
      "span": null,
-     "prob": 42,
-     "prob_text": "42%",
-     "chg_7d": 15,
+     "prob": 40,
+     "prob_text": "40%",
+     "chg_7d": -9,
      "thin": false,
      "url": "https://kalshi.com/markets/kxfrenchpres"
     }
@@ -375,51 +331,95 @@
   {
    "category": "geopolitics",
    "topic": "Middle East (Iran / Israel / Hormuz)",
-   "row": "Will the Iranian regime fall",
+   "row": "Israel x Iran ceasefire continues",
    "venue": "polymarket",
-   "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
+   "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Will the Iranian regime fall before 2027?",
+     "question": "Israel x Iran ceasefire continues through December 31?",
      "outcome": null,
      "span": null,
-     "prob": 1,
-     "prob_text": "1%",
-     "chg_7d": 0,
+     "prob": 89,
+     "prob_text": "89%",
+     "chg_7d": 10,
      "thin": false,
-     "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026"
-    },
-    {
-     "month": "2027-03",
-     "question": "Will the Iranian regime fall by March 31, 2027?",
-     "outcome": null,
-     "span": null,
-     "prob": 7,
-     "prob_text": "7%",
-     "chg_7d": 0,
-     "thin": false,
-     "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-march-31-2027"
+     "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963"
     }
    ]
   },
   {
    "category": "geopolitics",
    "topic": "Russia / Ukraine / NATO",
-   "row": "Russia military action against EU country",
+   "row": "Russia x Ukraine ceasefire agreement",
    "venue": "polymarket",
-   "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt",
+   "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Russia military action against an EU country by December 31, 2026?",
+     "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
      "outcome": null,
      "span": null,
-     "prob": 7,
-     "prob_text": "7%",
-     "chg_7d": -14,
+     "prob": 5,
+     "prob_text": "5%",
+     "chg_7d": -1,
      "thin": false,
-     "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt"
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
+    },
+    {
+     "month": "2027-01",
+     "question": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 12,
+     "prob_text": "12%",
+     "chg_7d": -3,
+     "thin": false,
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
+    },
+    {
+     "month": "2027-02",
+     "question": "Russia x Ukraine ceasefire agreement by February 28, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 15,
+     "prob_text": "15%",
+     "chg_7d": -3,
+     "thin": false,
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
+    },
+    {
+     "month": "2027-03",
+     "question": "Russia x Ukraine ceasefire agreement by March 31, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 22,
+     "prob_text": "22%",
+     "chg_7d": -1,
+     "thin": false,
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
+    },
+    {
+     "month": "2027-04",
+     "question": "Russia x Ukraine ceasefire agreement by April 30, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 27,
+     "prob_text": "27%",
+     "chg_7d": -1,
+     "thin": false,
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
+    },
+    {
+     "month": "2027-05",
+     "question": "Russia x Ukraine ceasefire agreement by May 31, 2027?",
+     "outcome": null,
+     "span": null,
+     "prob": 47,
+     "prob_text": "47%",
+     "chg_7d": -2,
+     "thin": false,
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by"
     }
    ]
   },
@@ -436,7 +436,7 @@
      "outcome": null,
      "span": null,
      "prob": 1,
-     "prob_text": "1%",
+     "prob_text": "<1%",
      "chg_7d": -1,
      "thin": false,
      "url": "https://polymarket.com/event/xi-jinping-out-before-2027"
@@ -455,11 +455,31 @@
      "question": "Who will officially lead Venezuela at the end of 2026? (Dec 31, 2026): Nicolás Maduro",
      "outcome": "Nicolás Maduro",
      "span": null,
-     "prob": 94,
-     "prob_text": "94%",
-     "chg_7d": -1,
+     "prob": 96,
+     "prob_text": "96%",
+     "chg_7d": 2,
      "thin": false,
      "url": "https://kalshi.com/markets/kxvenezuelaleader"
+    }
+   ]
+  },
+  {
+   "category": "us_politics",
+   "topic": "Shutdown / legislation / cabinet",
+   "row": "Government shutdown",
+   "venue": "polymarket",
+   "url": "https://polymarket.com/event/government-shutdown-by",
+   "cells": [
+    {
+     "month": "2026-12",
+     "question": "Government shutdown by December 12?",
+     "outcome": null,
+     "span": "by Dec 12",
+     "prob": 8,
+     "prob_text": "8%",
+     "chg_7d": -11,
+     "thin": false,
+     "url": "https://polymarket.com/event/government-shutdown-by"
     }
    ]
   },
@@ -475,9 +495,9 @@
      "question": "Government shutdown on Dec 12, 2026? (Dec 12, 2026)",
      "outcome": null,
      "span": "on Dec 12",
-     "prob": 26,
-     "prob_text": "26%",
-     "chg_7d": 7,
+     "prob": 10,
+     "prob_text": "10%",
+     "chg_7d": -8,
      "thin": false,
      "url": "https://kalshi.com/markets/kxgovtshutdown"
     }
@@ -497,7 +517,7 @@
      "span": null,
      "prob": 1,
      "prob_text": "1%",
-     "chg_7d": 0,
+     "chg_7d": -1,
      "thin": false,
      "url": "https://polymarket.com/event/trump-out-as-president-before-2027"
     }
@@ -506,51 +526,20 @@
   {
    "category": "us_politics",
    "topic": "Shutdown / legislation / cabinet",
-   "row": "Government shutdown",
+   "row": "Pete Hegseth out as Secretary of Defense",
    "venue": "polymarket",
-   "url": "https://polymarket.com/event/government-shutdown-by",
+   "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Government shutdown by December 12?",
-     "outcome": null,
-     "span": "by Dec 12",
-     "prob": 27,
-     "prob_text": "27%",
-     "chg_7d": 10,
-     "thin": false,
-     "url": "https://polymarket.com/event/government-shutdown-by"
-    }
-   ]
-  },
-  {
-   "category": "us_politics",
-   "topic": "Shutdown / legislation / cabinet",
-   "row": "Marco Rubio out as Secretary of State",
-   "venue": "polymarket",
-   "url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-byptptpt",
-   "cells": [
-    {
-     "month": "2026-12",
-     "question": "Marco Rubio out as Secretary of State by December 31, 2026?",
+     "question": "Pete Hegseth out as Secretary of Defense by December 31?",
      "outcome": null,
      "span": null,
      "prob": 6,
      "prob_text": "6%",
-     "chg_7d": 0,
+     "chg_7d": -6,
      "thin": false,
-     "url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-byptptpt"
-    },
-    {
-     "month": "2027-03",
-     "question": "Marco Rubio out as Secretary of State by March 31, 2027?",
-     "outcome": null,
-     "span": null,
-     "prob": 18,
-     "prob_text": "18%",
-     "chg_7d": 0,
-     "thin": false,
-     "url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-byptptpt"
+     "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31"
     }
    ]
   },
@@ -566,8 +555,8 @@
      "question": "Who will leave their role in the Trump administration in 2026? (before 2027): Mike Waltz",
      "outcome": "Mike Waltz",
      "span": "in 2026",
-     "prob": 82,
-     "prob_text": "82%",
+     "prob": 49,
+     "prob_text": "49%",
      "chg_7d": null,
      "thin": false,
      "url": "https://kalshi.com/markets/kxtrumpadminleave"
@@ -577,20 +566,20 @@
   {
    "category": "us_politics",
    "topic": "Other us_politics",
-   "row": "Next leader out of power",
-   "venue": "polymarket",
-   "url": "https://polymarket.com/event/next-leader-out-of-power-before-2027-no-starmer-or-petro-20260630194619406",
+   "row": "EO this week?",
+   "venue": "kalshi",
+   "url": "https://kalshi.com/markets/kxeoweek",
    "cells": [
     {
      "month": "2026-12",
-     "question": "Will Mahmoud Abbas be the next leader out before 2027?",
-     "outcome": "Abbas - President of Palestine",
-     "span": null,
-     "prob": 1,
-     "prob_text": "<1%",
-     "chg_7d": 0,
+     "question": "How many Executive Orders will Trump sign this week? (12/6 - 12/12) (Dec 6, 2026 to Dec 12, 2026): At least 2",
+     "outcome": "At least 2",
+     "span": "to Dec 12",
+     "prob": 99,
+     "prob_text": ">99%",
+     "chg_7d": null,
      "thin": false,
-     "url": "https://polymarket.com/event/next-leader-out-of-power-before-2027-no-starmer-or-petro-20260630194619406"
+     "url": "https://kalshi.com/markets/kxeoweek"
     }
    ]
   },
@@ -637,9 +626,9 @@
      "question": "How high will oil (WTI) get by Dec 31, 2026? (In 2026): $115.01 or above",
      "outcome": "$115.01 or above",
      "span": null,
-     "prob": 2,
-     "prob_text": "2%",
-     "chg_7d": -3,
+     "prob": 1,
+     "prob_text": "1%",
+     "chg_7d": -2,
      "thin": false,
      "url": "https://kalshi.com/markets/kxwtimax"
     }
@@ -674,14 +663,34 @@
    "cells": [
     {
      "month": "2026-12",
-     "question": "US gas prices this week (On Dec 14, 2026): Above 3.44",
-     "outcome": "Above 3.44",
+     "question": "US gas prices this week (On Dec 14, 2026): Above 3.42",
+     "outcome": "Above 3.42",
      "span": "on Dec 14",
-     "prob": 77,
-     "prob_text": "77%",
+     "prob": 94,
+     "prob_text": "94%",
      "chg_7d": null,
      "thin": false,
      "url": "https://kalshi.com/markets/kxaaagasw"
+    }
+   ]
+  },
+  {
+   "category": "commodities",
+   "topic": "Other commodities",
+   "row": "Which airlines will announce bankruptcy",
+   "venue": "polymarket",
+   "url": "https://polymarket.com/event/which-airlines-will-announce-bankruptcy-by-december-31",
+   "cells": [
+    {
+     "month": "2026-12",
+     "question": "Will Allegiant announce bankruptcy by December 31?",
+     "outcome": "Allegiant",
+     "span": null,
+     "prob": 2,
+     "prob_text": "2%",
+     "chg_7d": null,
+     "thin": false,
+     "url": "https://polymarket.com/event/which-airlines-will-announce-bankruptcy-by-december-31"
     }
    ]
   },
@@ -697,9 +706,9 @@
      "question": "How high will US gas prices get in 2026? (In 2026): Above $4.60",
      "outcome": "Above $4.60",
      "span": "in 2026",
-     "prob": 2,
-     "prob_text": "2%",
-     "chg_7d": -1,
+     "prob": 1,
+     "prob_text": "1%",
+     "chg_7d": -2,
      "thin": false,
      "url": "https://kalshi.com/markets/kxaaagasmax"
     }
@@ -714,34 +723,14 @@
    "cells": [
     {
      "month": "2026-12",
-     "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-     "outcome": "↓ 45,000",
+     "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+     "outcome": "↓ 40,000",
      "span": "in 2026",
-     "prob": 55,
-     "prob_text": "55%",
-     "chg_7d": null,
+     "prob": 34,
+     "prob_text": "34%",
+     "chg_7d": 19,
      "thin": false,
      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
-    }
-   ]
-  },
-  {
-   "category": "crypto",
-   "topic": "Bitcoin price ladders",
-   "row": "Bitcoin price Above/below",
-   "venue": "kalshi",
-   "url": "https://kalshi.com/markets/kxbtcd",
-   "cells": [
-    {
-     "month": "2026-12",
-     "question": "BTC price on Dec 11, 2026 at 5pm EST? (On Dec 11, 2026 at 5pm EST): $50,000 or above",
-     "outcome": "$50,000 or above",
-     "span": "on Dec 11",
-     "prob": 53,
-     "prob_text": "53%",
-     "chg_7d": null,
-     "thin": false,
-     "url": "https://kalshi.com/markets/kxbtcd"
     }
    ]
   },
@@ -757,11 +746,31 @@
      "question": "Will Satoshi move any Bitcoin in 2026?",
      "outcome": null,
      "span": "in 2026",
-     "prob": 3,
-     "prob_text": "3%",
-     "chg_7d": 1,
+     "prob": 2,
+     "prob_text": "2%",
+     "chg_7d": -2,
      "thin": false,
      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026"
+    }
+   ]
+  },
+  {
+   "category": "crypto",
+   "topic": "Bitcoin price ladders",
+   "row": "How low will Bitcoin fall this year?",
+   "venue": "kalshi",
+   "url": "https://kalshi.com/markets/kxbtcminy",
+   "cells": [
+    {
+     "month": "2026-12",
+     "question": "How low will Bitcoin get in 2026? (In 2026): Below $40,000.00",
+     "outcome": "Below $40,000.00",
+     "span": "in 2026",
+     "prob": 37,
+     "prob_text": "37%",
+     "chg_7d": 19,
+     "thin": false,
+     "url": "https://kalshi.com/markets/kxbtcminy"
     }
    ]
   },
@@ -774,12 +783,12 @@
    "cells": [
     {
      "month": "2026-12",
-     "question": "Bitcoin price at the end of 2026 (On Jan 1, 2027 at 12am EST): 50,000 to 54,999.99",
-     "outcome": "50,000 to 54,999.99",
+     "question": "Bitcoin price at the end of 2026 (On Jan 1, 2027 at 12am EST): 45,000 to 49,999.99",
+     "outcome": "45,000 to 49,999.99",
      "span": null,
-     "prob": 25,
-     "prob_text": "25%",
-     "chg_7d": 10,
+     "prob": 28,
+     "prob_text": "28%",
+     "chg_7d": 15,
      "thin": false,
      "url": "https://kalshi.com/markets/kxbtcy"
     }
@@ -794,11 +803,11 @@
    "cells": [
     {
      "month": "2026-12",
-     "question": "Will Ethereum reach $1,700 in December?",
-     "outcome": "↑ 1,700",
+     "question": "Will Ethereum dip to $1,300 in December?",
+     "outcome": "↓ 1,300",
      "span": "in December",
-     "prob": 45,
-     "prob_text": "45%",
+     "prob": 51,
+     "prob_text": "51%",
      "chg_7d": null,
      "thin": false,
      "url": "https://polymarket.com/event/what-price-will-ethereum-hit-in-december-2026"
@@ -817,9 +826,9 @@
      "question": "How low will Ethereum get in 2026? (2026): Below $1,250.00",
      "outcome": "Below $1,250.00",
      "span": "in 2026",
-     "prob": 32,
-     "prob_text": "32%",
-     "chg_7d": 15,
+     "prob": 36,
+     "prob_text": "36%",
+     "chg_7d": 9,
      "thin": false,
      "url": "https://kalshi.com/markets/kxethminy"
     }
