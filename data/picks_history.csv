@@ -4357,3 +4357,43 @@ snapshot_date,rank,ticker,sector,price_usd,composite,composite_dp,is_top20,unive
 2026-12-11,38,MSTR,Technology,60.16,-0.65,2,False,40,daily_build,2026-12-11T16:40:11-06:00,False,band15_25,2026-12-04
 2026-12-11,39,NVO,Healthcare,40.67,-0.77,2,False,40,daily_build,2026-12-11T16:40:11-06:00,False,band15_25,2026-12-04
 2026-12-11,40,COIN,Financial Services,97.53,-0.81,2,False,40,daily_build,2026-12-11T16:40:11-06:00,False,band15_25,2026-12-04
+2026-12-14,1,CRWD,Technology,227.34,0.814,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,2,NET,Technology,311.54,0.700,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,3,PLTR,Technology,175.89,0.599,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,4,SHOP,Technology,164.23,0.540,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,5,ARM,Technology,151.90,0.524,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,6,SMCI,Technology,21.20,0.477,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,7,AMD,Technology,408.50,0.462,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,8,LLY,Healthcare,1363.35,0.426,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,9,DDOG,Technology,176.00,0.394,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,10,ANET,Technology,189.23,0.321,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,11,NVDA,Technology,123.62,0.319,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,12,TSLA,Consumer Cyclical,362.57,0.314,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,13,WMT,Consumer Defensive,122.60,0.302,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,14,AAPL,Technology,332.67,0.267,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,15,AVGO,Technology,348.12,0.259,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,16,SNOW,Technology,278.10,0.243,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,17,META,Communication Services,659.14,0.24,2,True,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,18,GOOGL,Communication Services,266.59,0.191,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,19,MSFT,Technology,428.19,0.191,3,True,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,20,KO,Consumer Defensive,93.43,0.06,2,True,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,21,AMZN,Consumer Cyclical,253.28,0.03,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,22,HD,Consumer Cyclical,339.63,0.03,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,23,ORCL,Technology,98.60,0.020,3,False,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,24,COST,Consumer Defensive,1036.56,-0.000,3,False,40,daily_build,2026-12-14T16:40:17-06:00,True,band15_25,2026-12-11
+2026-12-14,25,NOW,Technology,77.99,-0.16,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,26,ADBE,Technology,204.93,-0.23,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,27,ABBV,Healthcare,286.58,-0.23,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,28,CRM,Technology,164.50,-0.33,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,29,JPM,Financial Services,294.09,-0.37,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,30,BAC,Financial Services,44.26,-0.47,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,31,NFLX,Communication Services,59.41,-0.50,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,32,UNH,Healthcare,339.82,-0.51,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,33,XOM,Energy,151.23,-0.52,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,34,CVX,Energy,196.88,-0.52,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,35,VZ,Communication Services,48.54,-0.53,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,36,T,Communication Services,22.55,-0.58,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,37,INTU,Technology,276.06,-0.61,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,38,MSTR,Technology,59.05,-0.61,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,39,NVO,Healthcare,39.51,-0.75,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
+2026-12-14,40,COIN,Financial Services,94.69,-0.81,2,False,40,daily_build,2026-12-14T16:40:17-06:00,False,band15_25,2026-12-11
