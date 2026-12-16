@@ -1,20 +1,20 @@
 {
- "taken_at": "2026-12-14T16:45:07",
+ "taken_at": "2026-12-16T16:45:08",
  "meetings": [
   {
    "meeting": "Jan 2027",
    "date": "2027-01-27",
    "month": "january",
    "kalshi": {
-    "cut": 0.0101,
-    "hold": 0.196,
-    "hike": 0.794,
+    "cut": 0.01,
+    "hold": 0.194,
+    "hike": 0.796,
     "quality": "firm",
-    "volume": 2950430,
+    "volume": 3482916,
     "outcomes": [
      {
       "outcome": "Hike 25bps",
-      "prob": 0.775
+      "prob": 0.785
      },
      {
       "outcome": "Fed maintains rate",
@@ -28,33 +28,33 @@
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
    "polymarket": {
-    "cut": 0.0121,
-    "hold": 0.1858,
-    "hike": 0.8021,
+    "cut": 0.0118,
+    "hold": 0.2021,
+    "hike": 0.7861,
     "quality": "firm",
-    "volume": 16206426,
+    "volume": 18767714,
     "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
    },
-   "p_move_by_then": 0.804
+   "p_move_by_then": 0.806
   },
   {
    "meeting": "Mar 2027",
    "date": "2027-03-17",
    "month": "march",
    "kalshi": {
-    "cut": 0.0664,
-    "hold": 0.3744,
-    "hike": 0.5592,
+    "cut": 0.0683,
+    "hold": 0.3659,
+    "hike": 0.5659,
     "quality": "firm",
-    "volume": 235216,
+    "volume": 253005,
     "outcomes": [
      {
       "outcome": "Hike 25bps",
-      "prob": 0.575
+      "prob": 0.565
      },
      {
       "outcome": "Fed maintains rate",
-      "prob": 0.395
+      "prob": 0.375
      },
      {
       "outcome": "Cut 25bps",
@@ -64,25 +64,25 @@
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
    "polymarket": {
-    "cut": 0.0595,
-    "hold": 0.3718,
-    "hike": 0.5687,
+    "cut": 0.0565,
+    "hold": 0.3764,
+    "hike": 0.5671,
     "quality": "firm",
-    "volume": 1223735,
+    "volume": 1258051,
     "url": "https://polymarket.com/event/fed-decision-in-march-2027"
    },
-   "p_move_by_then": 0.9266
+   "p_move_by_then": 0.929
   },
   {
    "meeting": "Apr 2027",
    "date": "2027-04-28",
    "month": "april",
    "kalshi": {
-    "cut": 0.1456,
-    "hold": 0.6553,
-    "hike": 0.199,
+    "cut": 0.1379,
+    "hold": 0.665,
+    "hike": 0.197,
     "quality": "firm",
-    "volume": 393948,
+    "volume": 395323,
     "outcomes": [
      {
       "outcome": "Fed maintains rate",
@@ -90,35 +90,35 @@
      },
      {
       "outcome": "Hike 25bps",
-      "prob": 0.195
+      "prob": 0.185
      },
      {
       "outcome": "Cut 25bps",
-      "prob": 0.125
+      "prob": 0.115
      }
     ],
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
    "polymarket": {
-    "cut": 0.1142,
-    "hold": 0.6814,
-    "hike": 0.2044,
+    "cut": 0.1145,
+    "hold": 0.6777,
+    "hike": 0.2078,
     "quality": "firm",
-    "volume": 327758,
+    "volume": 337689,
     "url": "https://polymarket.com/event/fed-decision-in-april-2027"
    },
-   "p_move_by_then": 0.9519
+   "p_move_by_then": 0.9528
   },
   {
    "meeting": "Jun 2027",
    "date": "2027-06-09",
    "month": "june",
    "kalshi": {
-    "cut": 0.1658,
-    "hold": 0.6181,
-    "hike": 0.2161,
+    "cut": 0.1515,
+    "hold": 0.6212,
+    "hike": 0.2273,
     "quality": "firm",
-    "volume": 61181,
+    "volume": 63318,
     "outcomes": [
      {
       "outcome": "Fed maintains rate",
@@ -126,67 +126,67 @@
      },
      {
       "outcome": "Hike 25bps",
-      "prob": 0.2
+      "prob": 0.215
      },
      {
       "outcome": "Cut 25bps",
-      "prob": 0.135
+      "prob": 0.12
      }
     ],
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
    "polymarket": {
-    "cut": 0.143,
-    "hold": 0.6383,
-    "hike": 0.2187,
+    "cut": 0.1457,
+    "hold": 0.6384,
+    "hike": 0.2159,
     "quality": "firm",
-    "volume": 33012,
+    "volume": 39266,
     "url": "https://polymarket.com/event/fed-decision-in-june-2027"
    },
-   "p_move_by_then": 0.9703
+   "p_move_by_then": 0.9707
   },
   {
    "meeting": "Jul 2027",
    "date": "2027-07-28",
    "month": "july",
    "kalshi": {
-    "cut": 0.1256,
-    "hold": 0.8241,
-    "hike": 0.0503,
+    "cut": 0.1317,
+    "hold": 0.7951,
+    "hike": 0.0732,
     "quality": "firm",
-    "volume": 223098,
+    "volume": 223663,
     "outcomes": [
      {
       "outcome": "Fed maintains rate",
-      "prob": 0.82
+      "prob": 0.815
      },
      {
       "outcome": "Cut 25bps",
-      "prob": 0.08
+      "prob": 0.105
      },
      {
-      "outcome": "Cut >25bps",
-      "prob": 0.045
+      "outcome": "Hike 25bps",
+      "prob": 0.07
      }
     ],
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
-   "p_move_by_then": 0.9755
+   "p_move_by_then": 0.9767
   },
   {
    "meeting": "Sep 2027",
    "date": "2027-09-15",
    "month": "september",
    "kalshi": {
-    "cut": 0.1117,
-    "hold": 0.8376,
-    "hike": 0.0508,
+    "cut": 0.1055,
+    "hold": 0.8392,
+    "hike": 0.0553,
     "quality": "firm",
-    "volume": 72219,
+    "volume": 72227,
     "outcomes": [
      {
       "outcome": "Fed maintains rate",
-      "prob": 0.825
+      "prob": 0.835
      },
      {
       "outcome": "Cut 25bps",
@@ -194,23 +194,23 @@
      },
      {
       "outcome": "Hike 25bps",
-      "prob": 0.045
+      "prob": 0.05
      }
     ],
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
-   "p_move_by_then": 0.9795
+   "p_move_by_then": 0.9804
   },
   {
    "meeting": "Oct 2027",
    "date": "2027-10-27",
    "month": "october",
    "kalshi": {
-    "cut": 0.0644,
-    "hold": 0.9158,
-    "hike": 0.0198,
+    "cut": 0.0637,
+    "hold": 0.9069,
+    "hike": 0.0294,
     "quality": "firm",
-    "volume": 349931,
+    "volume": 351893,
     "outcomes": [
      {
       "outcome": "Fed maintains rate",
@@ -222,23 +222,23 @@
      },
      {
       "outcome": "Hike 25bps",
-      "prob": 0.015
+      "prob": 0.025
      }
     ],
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
-   "p_move_by_then": 0.9812
+   "p_move_by_then": 0.9823
   },
   {
    "meeting": "Dec 2027",
    "date": "2027-12-08",
    "month": "december",
    "kalshi": {
-    "cut": 0.078,
-    "hold": 0.9024,
-    "hike": 0.0195,
+    "cut": 0.0825,
+    "hold": 0.8981,
+    "hike": 0.0194,
     "quality": "firm",
-    "volume": 248465,
+    "volume": 249079,
     "outcomes": [
      {
       "outcome": "Fed maintains rate",
@@ -246,7 +246,7 @@
      },
      {
       "outcome": "Cut 25bps",
-      "prob": 0.07
+      "prob": 0.075
      },
      {
       "outcome": "Hike 25bps",
@@ -255,7 +255,7 @@
     ],
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
-   "p_move_by_then": 0.983
+   "p_move_by_then": 0.9841
   }
  ],
  "next": {
@@ -263,15 +263,15 @@
   "date": "2027-01-27",
   "month": "january",
   "kalshi": {
-   "cut": 0.0101,
-   "hold": 0.196,
-   "hike": 0.794,
+   "cut": 0.01,
+   "hold": 0.194,
+   "hike": 0.796,
    "quality": "firm",
-   "volume": 2950430,
+   "volume": 3482916,
    "outcomes": [
     {
      "outcome": "Hike 25bps",
-     "prob": 0.775
+     "prob": 0.785
     },
     {
      "outcome": "Fed maintains rate",
@@ -285,24 +285,24 @@
    "url": "https://kalshi.com/markets/kxfeddecision"
   },
   "polymarket": {
-   "cut": 0.0121,
-   "hold": 0.1858,
-   "hike": 0.8021,
+   "cut": 0.0118,
+   "hold": 0.2021,
+   "hike": 0.7861,
    "quality": "firm",
-   "volume": 16206426,
+   "volume": 18767714,
    "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
   },
-  "p_move_by_then": 0.804
+  "p_move_by_then": 0.806
  },
  "first_likely_move": {
   "meeting": "Jan 2027",
   "date": "2027-01-27",
   "direction": "hike",
-  "prob": 0.794,
+  "prob": 0.796,
   "quality": "firm"
  },
  "first_cumulative_over_half": {
   "meeting": "Jan 2027",
-  "p": 0.804
+  "p": 0.806
  }
 }
