@@ -2543,8 +2543,9 @@ HTML = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <h1>Stock Portfolio Tracker</h1>
 <p class="lede">A live view of the broker equity book &mdash; every position
 measured against its cost basis and against the portfolio as a whole.
-Table figures convert between Mexican pesos and US dollars at the current rate; the performance tiles, the
-curves and the trade markers carry each trade&rsquo;s own exchange rate.</p>
+Market values convert between Mexican pesos and US dollars at the current rate; dollar cost and P&amp;L in
+the Holdings and Realized tables, the performance tiles, the curves and the trade markers carry each
+trade&rsquo;s own exchange rate.</p>
 <p class="asof">As of {asof} &middot; broker equity holdings &middot;
 USD/MXN {RATE:.4f}</p>''', DOCS)}
 <main class="container">
