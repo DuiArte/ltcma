@@ -2190,15 +2190,59 @@ REAL_FX    = sum(_d["realized_fx"] for _d in _segs.values())
 REAL_STOCK = REAL_TOTAL - REAL_FX
 assert abs(REAL_TOTAL - _rl["equity_realized_mxn"]) < 0.05, "segments do not sum to the ledger total"
 
+# Dollar view (2026-12-16). Until now this table's USD side was the peso amount at today's rate (plain cval), so
+# its dollar TOTAL disagreed with the USD-native "Realized since inception" tile, and a sale bought with a
+# cheaper peso could even show the wrong sign in dollars. The ledger carries pesos only, so each segment's
+# dollar result is rebuilt here from the sidecar's markers (every equity fill since inception, each with its
+# net amount in USD at its own day's rate) with the ledger's own rules: moving-average all-in cost, VGT 8:1 and
+# VUG 6:1 effective 2026-04-22, any later split from the ledger's `splits`, "(pre-split)" segments before one.
+# The SAME walk must reproduce every ledger segment in pesos and the sidecar's real_usd in dollars, or the
+# build stops: a mismatch means markers and ledger disagree on the fills (re-walk; never loosen this).
+_RSPL = {"VGT": (8.0, "2026-04-22"), "VUG": (6.0, "2026-04-22")}
+for _s in _rl.get("splits") or []:
+    _RSPL[_s["t"]] = (float(_s["factor"]), str(_s["ex"]))
+_rpos, _rdone, _RUSD = {}, set(), {}
+for _x in sorted(PK["markers"], key=lambda m: m["ts"]):
+    _t, _dd = _x["t"], str(_x["d"])[:10]
+    if _t in _RSPL and _t not in _rdone and _dd >= _RSPL[_t][1]:
+        if _t in _rpos:
+            _rpos[_t][0] *= _RSPL[_t][0]                  # shares re-based, cost unchanged
+        _rdone.add(_t)
+    _p = _rpos.setdefault(_t, [0.0, 0.0, 0.0])            # shares, cost MXN, cost USD
+    if _x["side"] == "buy":
+        _p[0] += _x["sh"]; _p[1] += _x["net_mxn"]; _p[2] += _x["net_usd"]
+        continue
+    _f = _x["sh"] / _p[0]
+    _cm, _cu = _p[1] * _f, _p[2] * _f
+    _a = _RUSD.setdefault(f"{_t} (pre-split)" if _t in _RSPL and _dd < _RSPL[_t][1] else _t,
+                          {"sh": 0.0, "pro_m": 0.0, "pro_u": 0.0, "cost_m": 0.0, "cost_u": 0.0})
+    _a["sh"] += _x["sh"]; _a["pro_m"] += _x["net_mxn"]; _a["pro_u"] += _x["net_usd"]
+    _a["cost_m"] += _cm; _a["cost_u"] += _cu
+    _p[0] -= _x["sh"]; _p[1] -= _cm; _p[2] -= _cu
+if set(_RUSD) != set(_segs):
+    raise SystemExit(f"realized USD: marker segments {sorted(_RUSD)} != ledger segments {sorted(_segs)} -- re-walk")
+for _t, _d in _segs.items():
+    _a = _RUSD[_t]
+    if abs(_a["sh"] - _d["shares_sold"]) > 1e-9 or abs(_a["pro_m"] - _a["cost_m"] - _d["realized_mxn"]) > 0.05:
+        raise SystemExit(f"realized USD: the marker walk does not reproduce the ledger segment {_t} -- re-walk")
+REAL_USD = sum(_a["pro_u"] - _a["cost_u"] for _a in _RUSD.values())
+if abs(REAL_USD - PK["real_usd"]) > 0.05:
+    raise SystemExit("realized USD: the segments do not sum to the sidecar's real_usd -- re-walk")
+
 # Rows are split SEGMENTS, not tickers: VGT's 2026-03-17 fill is in pre-split units and
 # folding it into the post-split total makes Avg Sell / Avg Cost meaningless.
 _RROWS = sorted(({"t": _t, "sh": _d["shares_sold"], "avg_sell": _d["avg_sell_net"],
                   "avg_cost": _d["avg_cost_allin"], "stock": _d["realized_stock_incl_interaction"],
-                  "fx": _d["realized_fx"], "total": _d["realized_mxn"]}
+                  "fx": _d["realized_fx"], "total": _d["realized_mxn"],
+                  "avg_sell_usd": _RUSD[_t]["pro_u"] / _d["shares_sold"],
+                  "avg_cost_usd": _RUSD[_t]["cost_u"] / _d["shares_sold"],
+                  "total_usd": _RUSD[_t]["pro_u"] - _RUSD[_t]["cost_u"]}
                  for _t, _d in _segs.items()), key=lambda r: -r["total"])
 print(f"  realized (sidecar {os.path.basename(_rlf[-1])}, as_of {_asof.date()}): "
       f"total {REAL_TOTAL:,.0f} stock {REAL_STOCK:,.0f} fx {REAL_FX:,.0f} | "
-      f"{len(_RROWS)} rows | fill set agrees with our merge ({len(_lsells)})")
+      f"{len(_RROWS)} rows | fill set agrees with our merge ({len(_lsells)}) | "
+      f"USD {REAL_USD:,.0f} at each fill's own rate (= sidecar real_usd; today's-rate translation "
+      f"{REAL_TOTAL / RATE:,.0f})")
 
 def _realized_row(r):
     # Scale once, here, so the data-s sort key and the rendered cell are the same scaled
@@ -2212,19 +2256,21 @@ def _realized_row(r):
     # identidad de arriba corre sobre el sidecar, antes de esto.
     _jr = _anon_j(r["t"], r["sh"], r["avg_sell"])
     _as, _ac = r["avg_sell"] * _jr, r["avg_cost"] * _jr
+    _asu, _acu = r["avg_sell_usd"] * _jr, r["avg_cost_usd"] * _jr     # the same jitter on the dollar prices
     sh, stock, fx, total = r["sh"]*SCALE, r["stock"]*SCALE, r["fx"]*SCALE, r["total"]*SCALE
+    tu = r["total_usd"] * SCALE                     # dollars: all of it is stock (a dollar holder has no peso leg)
     return (f"<tr><td data-s='{r['t']}'>{r['t']}</td>"
             f"<td data-s='{sh:.2f}'>{fmt_sh(sh)}</td>"
-            f"<td data-s='{_as:.4f}'>{cval(_as, 2)}</td>"
-            f"<td data-s='{_ac:.4f}'>{cval(_ac, 2)}</td>"
-            f"<td data-s='{stock:.2f}' class='{_cl(stock)}'>{cval(stock, signed=True)}</td>"
-            f"<td data-s='{fx:.2f}' class='{_cl(fx)}'>{cval(fx, signed=True)}</td>"
-            f"<td data-s='{total:.2f}' class='{_cl(total)}'>{cval(total, signed=True)}</td></tr>")
+            f"<td data-s='{_as:.4f}'>{cval_usd(_as, _asu, 2)}</td>"
+            f"<td data-s='{_ac:.4f}'>{cval_usd(_ac, _acu, 2)}</td>"
+            f"<td data-s='{stock:.2f}' {_cls2(stock, tu)}>{cval_usd(stock, tu, signed=True)}</td>"
+            f"<td data-s='{fx:.2f}' class='{_cl(fx)}'>{cval_usd(fx, None, signed=True)}</td>"
+            f"<td data-s='{total:.2f}' {_cls2(total, tu)}>{cval_usd(total, tu, signed=True)}</td></tr>")
 realized_rows = "".join(_realized_row(r) for r in _RROWS) or "<tr><td colspan='7' style='text-align:center;color:var(--muted);padding:16px'>No realized stock sales.</td></tr>"
 realized_foot = (f"<tr class='h-total'><td>TOTAL</td><td></td><td></td><td></td>"
-    f"<td class='{_cl(REAL_STOCK)}'>{cval(REAL_STOCK*SCALE, signed=True)}</td>"
-    f"<td class='{_cl(REAL_FX)}'>{cval(REAL_FX*SCALE, signed=True)}</td>"
-    f"<td class='{_cl(REAL_TOTAL)}'>{cval(REAL_TOTAL*SCALE, signed=True)}</td></tr>")
+    f"<td {_cls2(REAL_STOCK, REAL_USD)}>{cval_usd(REAL_STOCK*SCALE, REAL_USD*SCALE, signed=True)}</td>"
+    f"<td class='{_cl(REAL_FX)}'>{cval_usd(REAL_FX*SCALE, None, signed=True)}</td>"
+    f"<td {_cls2(REAL_TOTAL, REAL_USD)}>{cval_usd(REAL_TOTAL*SCALE, REAL_USD*SCALE, signed=True)}</td></tr>")
 realized_section = f"""<section class="block" id="realized"><h2>Realized P&amp;L Since Inception</h2>
 <p class="note">Every closed sale since inception, walked fill by fill against a
 moving-average cost basis that includes commissions and taxes; proceeds are net of
@@ -2232,7 +2278,9 @@ fees. Stock and FX are the same decomposition as the unrealized panel, with the 
 cross term folded into Stock, so the two legs sum to Total and
 (Avg&nbsp;Sell &minus; Avg&nbsp;Cost) &times; Shares reproduces it. VGT appears twice:
 its March sale predates the 8:1 split, and pre- and post-split units cannot share a
-per-share average. Dollar values are scaled and follow the currency toggle;
+per-share average. Amounts are scaled and follow the currency toggle. In dollars, each
+sale counts at its own day's exchange rate and its cost at each purchase's own rate, so the
+whole dollar result is Stock and the FX column shows &mdash;, as in the Holdings table;
 percentages and per-share prices are exact.</p>
 <div class="tile" style="padding:0 16px 8px;overflow-x:auto;-webkit-overflow-scrolling:touch">
 <table class="ptable" style="min-width:560px"><thead><tr>
