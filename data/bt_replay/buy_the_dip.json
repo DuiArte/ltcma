@@ -3,11 +3,11 @@
  "label": "out-of-sample replay",
  "rules_frozen": "2026-05-26",
  "start": "2026-05-26",
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "metrics": {
   "return_pct": -0.36,
   "max_drawdown_pct": -2.39,
-  "trading_days": 143,
+  "trading_days": 144,
   "n_trades": 13,
   "open_positions": 0
  },
@@ -165,6 +165,7 @@
   {"date":"2026-12-14","value":99.64},
   {"date":"2026-12-15","value":99.64},
   {"date":"2026-12-16","value":99.64},
-  {"date":"2026-12-17","value":99.64}
+  {"date":"2026-12-17","value":99.64},
+  {"date":"2026-12-18","value":99.64}
  ]
 }

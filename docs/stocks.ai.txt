@@ -1,25 +1,25 @@
 STOCK COMPOSITE PICKS — AI COPY (low-token)
-asof=17 Dec 2026; universe=40; target=mean post-FOMC fwd5; coverage=40/40; fallback=False
-composite=sum(corr-derived-weight*zscore); weights private; picks=20 names, rule=band15_25: a listed name stays while rank<=25; an unlisted name enters at rank<=15 (displacing the worst-ranked pick); other free places go to the best-ranked unlisted names; band15_25 since 2026-11-09; macro inputs rebuilt weekly since 2026-11-09 (frozen at May 2026 data before; entries/exits on 2026-11-09 are a method change); exit_median_td: most model moves (1925 of 2500) on frozen inputs, likely overstates stays
+asof=18 Dec 2026; universe=40; target=mean post-FOMC fwd5; coverage=40/40; fallback=False
+composite=sum(corr-derived-weight*zscore); weights private; picks=20 names, rule=band15_25: a listed name stays while rank<=25; an unlisted name enters at rank<=15 (displacing the worst-ranked pick); other free places go to the best-ranked unlisted names; band15_25 since 2026-11-09; macro inputs rebuilt weekly since 2026-11-09 (frozen at May 2026 data before; entries/exits on 2026-11-09 are a method change); exit_median_td: most model moves (1925 of 2525) on frozen inputs, likely overstates stays
 fields: rank|ticker|sector|price|composite|dominant_var
 tracker fields (appended; na = not available today; on_list_since prefixed >= only when the spell began before the stored history): on_list_since|td_on_list|ret_since_entry_pct|vs_spy_pp|exit_median_td|target_mean|target_upside_pct|next_earnings
-1|CRWD|Technology|241.10|+0.807|12-1 momentum|2026-11-09|28|+5.5|+9.9|>137|256.16|+6.2|2027-03-02 bmo
-2|NET|Technology|366.05|+0.699|Buffett score|2026-06-04|137|+36.3|+41.3|>137|375.11|+2.5|2027-02-09 amc
-3|PLTR|Technology|194.80|+0.597|Margin of safety|2026-06-04|137|+37.5|+42.5|>137|222.58|+14.3|2027-02-01 amc
-4|SHOP|Technology|166.63|+0.531|Margin of safety|2026-11-09|28|+9.6|+14.0|>137|177.72|+6.7|2027-02-10 bmo
-5|ARM|Technology|192.60|+0.517|Margin of safety|2026-11-09|28|+3.4|+7.8|>137|267.73|+39.0|2027-02-03 amc
-6|SMCI|Technology|25.44|+0.479|Revenue growth|2026-06-04|137|-45.8|-40.7|>137|43.60|+71.4|2027-02-02 amc
-7|AMD|Technology|507.18|+0.465|12-1 momentum|2026-11-03|32|+4.8|+9.5|>137|643.13|+26.8|2027-02-02 amc
-8|LLY|Healthcare|1325.00|+0.417|Margin of safety|2026-06-04|137|+17.7|+22.8|>137|1528.23|+15.3|2027-02-03 bmo
-9|DDOG|Technology|201.23|+0.405|Buffett score|2026-08-05|95|-28.9|-22.4|>137|267.51|+32.9|2027-02-11 bmo
-10|NVDA|Technology|137.77|+0.350|Margin of safety|2026-06-04|137|-37.0|-32.0|>137|232.07|+68.4|2027-02-24 amc
-11|ANET|Technology|219.67|+0.332|Rate beta|2026-11-09|28|+18.0|+22.5|>137|249.65|+13.6|2027-02-09 amc
-12|TSLA|Consumer Cyclical|376.03|+0.305|Buffett score|2026-11-09|28|-0.5|+3.9|>137|406.72|+8.2|2027-01-27 amc
-13|WMT|Consumer Defensive|120.12|+0.293|Buffett score|2026-06-04|137|+2.0|+7.0|>137|136.80|+13.9|2027-02-18 bmo
-14|AVGO|Technology|389.05|+0.265|Revenue growth|2026-06-05|136|+0.9|+3.4|>137|502.07|+29.0|2027-03-03 amc
-15|AAPL|Technology|328.73|+0.263|Margin of safety|2026-06-04|137|+5.6|+10.6|>137|350.33|+6.6|2027-01-28 amc
-17|SNOW|Technology|285.05|+0.239|Buffett score|2026-09-03|74|-20.0|-13.0|124|431.24|+51.3|2027-02-24 amc
-18|GOOGL|Communication Services|279.92|+0.189|Margin of safety|2026-07-23|104|-11.9|-9.3|124|391.43|+39.8|2027-02-03 amc
-19|MSFT|Technology|439.20|+0.187|Margin of safety|2026-08-19|85|-9.3|-2.8|124|634.70|+44.5|2027-01-27 amc
-20|ORCL|Technology|120.01|+0.079|Margin of safety|2026-06-04|137|-49.2|-44.2|124|204.36|+70.3|2027-03-11 amc
-24|COST|Consumer Defensive|1019.70|-0.015|Margin of safety|2026-06-04|137|+4.9|+9.9|15|1117.44|+9.6|2027-03-04 amc
+1|CRWD|Technology|255.14|+0.810|12-1 momentum|2026-11-09|29|+11.6|+15.0|>138|255.62|+0.2|2027-03-02 bmo
+2|NET|Technology|374.83|+0.698|Buffett score|2026-06-04|138|+39.5|+43.5|>138|376.14|+0.3|2027-02-09 amc
+3|PLTR|Technology|204.26|+0.597|Margin of safety|2026-06-04|138|+44.1|+48.1|>138|222.58|+9.0|2027-02-01 amc
+4|SHOP|Technology|165.71|+0.528|Margin of safety|2026-11-09|29|+9.0|+12.3|>138|177.72|+7.2|2027-02-10 bmo
+5|ARM|Technology|195.25|+0.515|Margin of safety|2026-11-09|29|+4.8|+8.2|>138|267.73|+37.1|2027-02-03 amc
+6|SMCI|Technology|26.06|+0.480|Revenue growth|2026-06-04|138|-44.4|-40.5|>138|43.60|+67.3|2027-02-02 amc
+7|AMD|Technology|512.84|+0.463|12-1 momentum|2026-11-03|33|+6.0|+9.6|>138|643.13|+25.4|2027-02-02 amc
+8|LLY|Healthcare|1315.00|+0.414|Margin of safety|2026-06-04|138|+16.9|+20.8|>138|1528.23|+16.2|2027-02-03 bmo
+9|DDOG|Technology|203.12|+0.404|Buffett score|2026-08-05|96|-28.3|-22.8|>138|267.51|+31.7|2027-02-11 bmo
+10|NVDA|Technology|141.22|+0.351|Margin of safety|2026-06-04|138|-35.4|-31.5|>138|232.07|+64.3|2027-02-24 amc
+11|ANET|Technology|226.20|+0.332|Rate beta|2026-11-09|29|+21.5|+24.9|>138|249.65|+10.4|2027-02-09 amc
+12|TSLA|Consumer Cyclical|393.33|+0.303|Buffett score|2026-11-09|29|+4.0|+7.4|>138|406.72|+3.4|2027-01-27 amc
+13|WMT|Consumer Defensive|121.78|+0.291|Buffett score|2026-06-04|138|+3.4|+7.4|>138|136.80|+12.3|2027-02-18 bmo
+14|AAPL|Technology|337.76|+0.263|Margin of safety|2026-06-04|138|+8.5|+12.4|>138|350.33|+3.7|2027-01-28 amc
+15|AVGO|Technology|391.05|+0.263|Revenue growth|2026-06-05|137|+1.4|+2.8|>138|502.07|+28.4|2027-03-03 amc
+16|SNOW|Technology|294.88|+0.245|Buffett score|2026-09-03|75|-17.3|-11.4|126|431.24|+46.2|2027-02-24 amc
+18|MSFT|Technology|452.15|+0.187|Margin of safety|2026-08-19|86|-6.6|-1.2|126|634.70|+40.4|2027-01-27 amc
+19|GOOGL|Communication Services|282.49|+0.187|Margin of safety|2026-07-23|105|-11.1|-9.6|126|391.43|+38.6|2027-02-03 amc
+20|ORCL|Technology|120.46|+0.081|Margin of safety|2026-06-04|138|-49.0|-45.1|126|204.36|+69.6|2027-03-11 amc
+24|COST|Consumer Defensive|1041.02|-0.005|12-1 momentum|2026-06-04|138|+7.1|+11.0|15|1117.44|+7.3|2027-03-04 amc
