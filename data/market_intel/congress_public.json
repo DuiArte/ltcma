@@ -1,26 +1,26 @@
 {
- "as_of": "2026-12-16",
- "built": "2026-12-18T08:01:04",
+ "as_of": "2026-12-17",
+ "built": "2026-12-21T08:00:49",
  "coverage": {
   "house": {
    "source": "House Clerk PTR filings (official)",
-   "since": "2026-06-01",
-   "filings_parsed": 252,
+   "since": "2026-06-04",
+   "filings_parsed": 247,
    "needs_ocr": 5,
    "ocr_filled_from_mirror": 3285,
    "parse_fail": 0,
    "parse_rate_text_pdfs": 1.0,
-   "rows": 5480,
+   "rows": 5438,
    "comp_rows": 0,
-   "date_anomalies": 3,
+   "date_anomalies": 2,
    "unmatched_districts": []
   },
   "senate": {
    "status": "mirror",
    "source": "open dataset austin-starks/congressional-stock-trades (built from official Senate eFD filings; validated 99.6% vs our own House parse, 2026-10-23)",
-   "generatedAt": "2026-12-18T04:59:17.080Z",
+   "generatedAt": "2026-12-21T13:53:39.518Z",
    "processedAt": "2026-12-18T02:22:54.387Z",
-   "rows": 1674
+   "rows": 1671
   },
   "coverage": "full",
   "missing": []
@@ -183,18 +183,6 @@
    "last_filed": "2026-12-09"
   },
   {
-   "member": "Kevin Hern",
-   "party": "R",
-   "state_dst": "OK01",
-   "trades": 188,
-   "buy_mid": 1383500,
-   "sell_mid": 8181000,
-   "net_mid": -6797500,
-   "median_lag": 20.0,
-   "late": 0,
-   "last_filed": "2026-11-24"
-  },
-  {
    "member": "Diana Harshbarger",
    "party": "R",
    "state_dst": "TN01",
@@ -205,18 +193,6 @@
    "median_lag": 33,
    "late": 12,
    "last_filed": "2026-11-23"
-  },
-  {
-   "member": "Josh Gottheimer",
-   "party": "D",
-   "state_dst": "NJ05",
-   "trades": 63,
-   "buy_mid": 3793000,
-   "sell_mid": 3815000,
-   "net_mid": -22000,
-   "median_lag": 27,
-   "late": 0,
-   "last_filed": "2026-12-15"
   },
   {
    "member": "Suzan K. DelBene",
@@ -243,6 +219,18 @@
    "last_filed": "2026-09-09"
   },
   {
+   "member": "Kevin Hern",
+   "party": "R",
+   "state_dst": "OK01",
+   "trades": 183,
+   "buy_mid": 1383500,
+   "sell_mid": 5181000,
+   "net_mid": -3797500,
+   "median_lag": 20,
+   "late": 0,
+   "last_filed": "2026-11-24"
+  },
+  {
    "member": "Tommy Tuberville",
    "party": "R",
    "state_dst": "AL-Sen",
@@ -253,6 +241,30 @@
    "median_lag": 817,
    "late": 177,
    "last_filed": "2026-12-07"
+  },
+  {
+   "member": "Josh Gottheimer",
+   "party": "D",
+   "state_dst": "NJ05",
+   "trades": 43,
+   "buy_mid": 2604000,
+   "sell_mid": 2626000,
+   "net_mid": -22000,
+   "median_lag": 31,
+   "late": 0,
+   "last_filed": "2026-12-15"
+  },
+  {
+   "member": "Steve Cohen",
+   "party": "D",
+   "state_dst": "TN09",
+   "trades": 8,
+   "buy_mid": 2600000,
+   "sell_mid": 8000,
+   "net_mid": 2592000,
+   "median_lag": 12.5,
+   "late": 0,
+   "last_filed": "2026-12-17"
   },
   {
    "member": "Pete Sessions",
@@ -277,18 +289,6 @@
    "median_lag": 25.0,
    "late": 1,
    "last_filed": "2026-12-04"
-  },
-  {
-   "member": "Steve Cohen",
-   "party": "D",
-   "state_dst": "TN09",
-   "trades": 7,
-   "buy_mid": 2225000,
-   "sell_mid": 8000,
-   "net_mid": 2217000,
-   "median_lag": 12,
-   "late": 0,
-   "last_filed": "2026-12-08"
   },
   {
    "member": "Harriet M. Hageman",
@@ -411,18 +411,6 @@
    "last_filed": "2026-12-04"
   },
   {
-   "member": "Sheldon Whitehouse",
-   "party": "D",
-   "state_dst": "RI-Sen",
-   "trades": 22,
-   "buy_mid": 40500,
-   "sell_mid": 690000,
-   "net_mid": -649500,
-   "median_lag": 20.0,
-   "late": 0,
-   "last_filed": "2026-11-02"
-  },
-  {
    "member": "Jonathan L. Jackson",
    "party": "D",
    "state_dst": "IL01",
@@ -433,6 +421,18 @@
    "median_lag": 27,
    "late": 0,
    "last_filed": "2026-12-14"
+  },
+  {
+   "member": "Thomas H. Kean, Jr.",
+   "party": "R",
+   "state_dst": "NJ07",
+   "trades": 54,
+   "buy_mid": 326500,
+   "sell_mid": 337500,
+   "net_mid": -11000,
+   "median_lag": 32.0,
+   "late": 0,
+   "last_filed": "2026-12-17"
   },
   {
    "member": "David J. Taylor",
@@ -457,18 +457,6 @@
    "median_lag": 311.0,
    "late": 77,
    "last_filed": "2026-11-10"
-  },
-  {
-   "member": "Thomas H. Kean, Jr.",
-   "party": "R",
-   "state_dst": "NJ07",
-   "trades": 47,
-   "buy_mid": 302500,
-   "sell_mid": 305500,
-   "net_mid": -3000,
-   "median_lag": 30,
-   "late": 0,
-   "last_filed": "2026-11-19"
   },
   {
    "member": "Ann Wagner",
@@ -505,44 +493,56 @@
    "median_lag": 25,
    "late": 0,
    "last_filed": "2026-11-29"
+  },
+  {
+   "member": "Katherine M. Clark",
+   "party": "D",
+   "state_dst": "MA05",
+   "trades": 8,
+   "buy_mid": 387500,
+   "sell_mid": 0,
+   "net_mid": 387500,
+   "median_lag": 28.0,
+   "late": 0,
+   "last_filed": "2026-07-14"
   }
  ],
  "flows": {
   "28d": [
    {
+    "sector": "Industrials",
+    "buy": 574500,
+    "sell": 1019500,
+    "n": 112,
+    "net": -445000
+   },
+   {
     "sector": "Financial Services",
     "buy": 313500,
-    "sell": 1097500,
-    "n": 77,
-    "net": -784000
+    "sell": 722500,
+    "n": 76,
+    "net": -409000
    },
    {
     "sector": "Communication Services",
     "buy": 387500,
-    "sell": 871500,
-    "n": 66,
-    "net": -484000
-   },
-   {
-    "sector": "Industrials",
-    "buy": 566500,
-    "sell": 1003500,
-    "n": 109,
-    "net": -437000
+    "sell": 788500,
+    "n": 64,
+    "net": -401000
    },
    {
     "sector": "Technology",
-    "buy": 2357000,
-    "sell": 2714000,
-    "n": 214,
+    "buy": 2365000,
+    "sell": 2722000,
+    "n": 216,
     "net": -357000
    },
    {
     "sector": "Healthcare",
     "buy": 249000,
-    "sell": 436500,
-    "n": 62,
-    "net": -187500
+    "sell": 444500,
+    "n": 63,
+    "net": -195500
    },
    {
     "sector": "Consumer Cyclical",
@@ -581,18 +581,18 @@
    },
    {
     "sector": "Utilities",
-    "buy": 40000,
+    "buy": 48000,
     "sell": 40500,
-    "n": 7,
-    "net": -500
+    "n": 8,
+    "net": 7500
    }
   ],
   "91d": [
    {
     "sector": "Technology",
-    "buy": 3921000,
-    "sell": 5659500,
-    "n": 470,
+    "buy": 3929000,
+    "sell": 5667500,
+    "n": 472,
     "net": -1738500
    },
    {
@@ -611,10 +611,10 @@
    },
    {
     "sector": "Industrials",
-    "buy": 1113500,
-    "sell": 2456500,
-    "n": 244,
-    "net": -1343000
+    "buy": 1121500,
+    "sell": 2472500,
+    "n": 247,
+    "net": -1351000
    },
    {
     "sector": "Consumer Cyclical",
@@ -624,18 +624,18 @@
     "net": -1130500
    },
    {
-    "sector": "Communication Services",
-    "buy": 700500,
-    "sell": 1695500,
-    "n": 146,
-    "net": -995000
-   },
-   {
     "sector": "Healthcare",
     "buy": 1149500,
-    "sell": 2142500,
+    "sell": 2118000,
     "n": 254,
-    "net": -993000
+    "net": -968500
+   },
+   {
+    "sector": "Communication Services",
+    "buy": 700500,
+    "sell": 1663000,
+    "n": 145,
+    "net": -962500
    },
    {
     "sector": "Consumer Defensive",
@@ -653,10 +653,10 @@
    },
    {
     "sector": "Utilities",
-    "buy": 176500,
+    "buy": 184500,
     "sell": 243000,
-    "n": 31,
-    "net": -66500
+    "n": 32,
+    "net": -58500
    },
    {
     "sector": "Real Estate",
@@ -1665,6 +1665,174 @@
   }
  ],
  "rows": [
+  {
+   "member": "Thomas H. Kean, Jr.",
+   "party": "R",
+   "state_dst": "NJ07",
+   "ticker": "AKAM",
+   "asset": "Akamai Technologies, Inc. - Common Stock (AKAM)",
+   "asset_type": "ST",
+   "direction": "P",
+   "owner": "self",
+   "tx_date": "2026-11-25",
+   "filed_date": "2026-12-17",
+   "lag_days": 22,
+   "sector": "Technology",
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$1K-15K"
+  },
+  {
+   "member": "Thomas H. Kean, Jr.",
+   "party": "R",
+   "state_dst": "NJ07",
+   "ticker": "ESAB",
+   "asset": "ESAB Corporation Common Stock (ESAB)",
+   "asset_type": "ST",
+   "direction": "S-partial",
+   "owner": "self",
+   "tx_date": "2026-11-12",
+   "filed_date": "2026-12-17",
+   "lag_days": 35,
+   "sector": "Industrials",
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$1K-15K"
+  },
+  {
+   "member": "Thomas H. Kean, Jr.",
+   "party": "R",
+   "state_dst": "NJ07",
+   "ticker": "FIS",
+   "asset": "Fidelity National Information Services, Inc. Common Stock (FIS)",
+   "asset_type": "ST",
+   "direction": "S",
+   "owner": "self",
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-12-17",
+   "lag_days": 37,
+   "sector": "Technology",
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$1K-15K"
+  },
+  {
+   "member": "Thomas H. Kean, Jr.",
+   "party": "R",
+   "state_dst": "NJ07",
+   "ticker": "MTZ",
+   "asset": "MasTec, Inc. Common Stock (MTZ)",
+   "asset_type": "ST",
+   "direction": "P",
+   "owner": "self",
+   "tx_date": "2026-11-03",
+   "filed_date": "2026-12-17",
+   "lag_days": 44,
+   "sector": "Industrials",
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$1K-15K"
+  },
+  {
+   "member": "Thomas H. Kean, Jr.",
+   "party": "R",
+   "state_dst": "NJ07",
+   "ticker": "NVT",
+   "asset": "nVent Electric plc Ordinary Shares (NVT)",
+   "asset_type": "ST",
+   "direction": "S-partial",
+   "owner": "self",
+   "tx_date": "2026-11-03",
+   "filed_date": "2026-12-17",
+   "lag_days": 44,
+   "sector": "Industrials",
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$1K-15K"
+  },
+  {
+   "member": "Thomas H. Kean, Jr.",
+   "party": "R",
+   "state_dst": "NJ07",
+   "ticker": "SYK",
+   "asset": "Stryker Corporation Common Stock (SYK)",
+   "asset_type": "ST",
+   "direction": "S-partial",
+   "owner": "self",
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-17",
+   "lag_days": 17,
+   "sector": "Healthcare",
+   "jur": "JUR-3",
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$1K-15K"
+  },
+  {
+   "member": "Thomas H. Kean, Jr.",
+   "party": "R",
+   "state_dst": "NJ07",
+   "ticker": "TLN",
+   "asset": "Talen Energy Corporation (TLN)",
+   "asset_type": "ST",
+   "direction": "P",
+   "owner": "self",
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-12-17",
+   "lag_days": 37,
+   "sector": "Utilities",
+   "jur": "JUR-3",
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$1K-15K"
+  },
+  {
+   "member": "Steve Cohen",
+   "party": "D",
+   "state_dst": "TN09",
+   "ticker": null,
+   "asset": "US Tres Bill Int 0.000% mat 11/26/2027 dtd 11/27/2026",
+   "asset_type": "GS",
+   "direction": "P",
+   "owner": "self",
+   "tx_date": "2026-11-27",
+   "filed_date": "2026-12-17",
+   "lag_days": 20,
+   "sector": null,
+   "jur": null,
+   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf",
+   "comp": false,
+   "status": "New",
+   "spouse_over": false,
+   "chamber": "House",
+   "amount": "$250K-500K"
+  },
   {
    "member": "Scott H. Peters",
    "party": "D",
@@ -55676,48 +55844,6 @@
    "spouse_over": false,
    "chamber": "House",
    "amount": "$250K-500K"
-  },
-  {
-   "member": "Pete Sessions",
-   "party": "R",
-   "state_dst": "TX17",
-   "ticker": "ABBV",
-   "asset": "AbbVie Inc. Common Stock (ABBV)",
-   "asset_type": "ST",
-   "direction": "S",
-   "owner": "self",
-   "tx_date": "2026-09-14",
-   "filed_date": "2026-09-18",
-   "lag_days": 4,
-   "sector": "Healthcare",
-   "jur": null,
-   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035480.pdf",
-   "comp": false,
-   "status": "New",
-   "spouse_over": false,
-   "chamber": "House",
-   "amount": "$15K-50K"
-  },
-  {
-   "member": "Pete Sessions",
-   "party": "R",
-   "state_dst": "TX17",
-   "ticker": "GOOGL",
-   "asset": "Alphabet Inc. - Class A Common Stock (GOOGL)",
-   "asset_type": "ST",
-   "direction": "S",
-   "owner": "self",
-   "tx_date": "2026-09-14",
-   "filed_date": "2026-09-18",
-   "lag_days": 4,
-   "sector": "Communication Services",
-   "jur": null,
-   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035480.pdf",
-   "comp": false,
-   "status": "New",
-   "spouse_over": false,
-   "chamber": "House",
-   "amount": "$15K-50K"
   }
  ]
 }
