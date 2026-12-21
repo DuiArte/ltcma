@@ -3,12 +3,12 @@
  "label": "out-of-sample replay",
  "rules_frozen": "2026-05-26",
  "start": "2026-05-26",
- "asof": "2026-12-18",
+ "asof": "2026-12-21",
  "metrics": {
-  "return_pct": -7.63,
+  "return_pct": -7.56,
   "max_drawdown_pct": -12.04,
-  "trading_days": 144,
-  "n_rebalances": 29
+  "trading_days": 145,
+  "n_rebalances": 30
  },
  "seam": {
   "check": "the frozen engine's daily equity on fresh prices vs the same engine on the frozen price file (relative)",
@@ -165,6 +165,7 @@
   {"date":"2026-12-15","value":91.56},
   {"date":"2026-12-16","value":91.39},
   {"date":"2026-12-17","value":92.56},
-  {"date":"2026-12-18","value":92.37}
+  {"date":"2026-12-18","value":92.59},
+  {"date":"2026-12-21","value":92.44}
  ]
 }
